@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/BOREAL.exe"><b>Télécharger le lanceur BORÉAL · Windows 64 bits · 2,5 Mo</b></a>
   &nbsp; · &nbsp; <a href="https://github.com/jeck911/Bor-al-Maze-TD/releases/latest">Notes de version</a>
+  &nbsp; · &nbsp; <a href="#configuration-pc">Configuration PC</a>
   &nbsp; · &nbsp; <a href="GUIDE.md">Guide du jeu</a>
   &nbsp; · &nbsp; <a href="https://github.com/jeck911/Bor-al-Maze-TD/issues/new/choose">Donner un avis</a>
 </p>
@@ -62,6 +63,23 @@ Le **Salon multijoueur** affiche séparément les personnes dans le salon et les
 | **La Mine d’Io** | **Caldeira** | **Station Polaire** |
 
 [Ouvrir la galerie en grand](GALERIE.md) · [Voir les cartes et les conseils de jeu](GUIDE.md)
+
+## Configuration PC
+
+Ces deux configurations sont des **objectifs de bêta à confirmer**. Les mesures disponibles ont été faites sur un PC plus puissant. La carte, les vagues et le nombre de défenses font varier la cadence.
+
+| | Minimum visé | Recommandé |
+| --- | --- | --- |
+| Objectif à 1 920 × 1 080 | 30 FPS · Performance | 60 FPS · Équilibré |
+| Processeur | Core i5-8400 ou Ryzen 5 2600 | Core i5-12400F ou Ryzen 5 5600 |
+| Carte graphique de bureau | [GeForce GTX 1650 4 Go](https://www.msi.com/Graphics-Card/GeForce-GTX-1650-VENTUS-XS-4G/Specification) | [GeForce RTX 3060](https://www.nvidia.com/fr-fr/geforce/graphics-cards/30-series/rtx-3060-3060ti/) ou [Radeon RX 6600](https://www.amd.com/fr/products/graphics/desktops/radeon/6000-series/amd-radeon-rx-6600.html) |
+| Mémoire vive | 8 Go | 16 Go |
+| Système conseillé | Windows 11 64 bits | Windows 11 64 bits |
+| Stockage libre à l’installation | 5,2 Go sur le même disque | 6 Go sur SSD |
+
+**Mesure sur Minuit sur Vesta, avec interface** · 239 / 224 / 212 FPS en moyenne sur les profils Performance, Équilibré et Élevé, dans cet ordre. Test court de la 0.1.3 en 1080p sur Core i7-14700KF, RTX 4070 Ti SUPER et 32 Go de RAM, avec 154 tours, une centaine d’ennemis et la météo active. V-Sync désactivée et cadence illimitée. [Voir les mesures sur six cartes](GUIDE.md#mesures-de-performance).
+
+Pour comparer ton PC, appuie sur **F3** en partie. Dans **Réglages → Graphismes**, coupe la synchronisation verticale et choisis la cadence sans limite le temps du test. Indique ta configuration, le profil, la carte, la vague et les FPS dans [ton retour de bêta](https://github.com/jeck911/Bor-al-Maze-TD/issues/new?template=probleme.yml).
 
 ## Installation et mises à jour
 

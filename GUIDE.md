@@ -26,6 +26,27 @@ En bas du menu, clique sur **Rechercher une mise à jour** pour vérifier à nou
 
 Tu peux jouer en solo hors ligne. La recherche des mises à jour sur GitHub est indépendante du partage des rapports de bêta.
 
+## Mesures de performance
+
+[Configurations PC visées pour la bêta](README.md#configuration-pc)
+
+Tests locaux de BORÉAL 0.1.3 sous Windows 11 avec un Core i7-14700KF, une GeForce RTX 4070 Ti SUPER et 32 Go de mémoire. Affichage en 1 920 × 1 080, Direct3D 12, météo active, audio coupé, V-Sync désactivée et aucune limite de FPS. Les profils modulent la résolution interne du rendu 3D à 72 %, 86 % et 100 % par axe.
+
+Sur **Minuit sur Vesta**, le jeu en fenêtre avec l’interface complète a donné **239 / 224 / 212 FPS** en moyenne, respectivement en Performance, Équilibré et Élevé. Chaque échantillon dure environ 2,15 secondes après stabilisation du rendu.
+
+Le tableau ci-dessous indique les **FPS moyens hors écran** sur six cartes. Chaque mesure couvre quatre secondes de combat avec 154 défenses et environ 100 ennemis. Le banc utilise la caméra du jeu sans afficher l’interface complète. La position des ennemis évolue entre les mesures.
+
+| Carte | Performance | Équilibré | Élevé |
+| --- | ---: | ---: | ---: |
+| Plateforme Néréide | 226 | 201 | 177 |
+| Minuit sur Vesta | 218 | 200 | 190 |
+| Bastion Sirocco | 217 | 197 | 173 |
+| La Mine d’Io | 212 | 199 | 188 |
+| Caldeira | 226 | 195 | 176 |
+| Station Polaire | 210 | 196 | 186 |
+
+Ces mesures courtes ne prédisent pas les ralentissements en fin de partie ou sur un autre ordinateur. Si tu testes une des configurations visées, précise aussi le nombre de joueurs et la vague atteinte.
+
 ## Découvrir les six cartes
 
 Ouvre **Un joueur**. La sélection s’ouvre sur les six nouveautés. Les flèches permettent de revenir aux anciens secteurs. Chaque environnement possède aussi une carte de coopération et une carte de duel. Le jeu compte désormais **24 secteurs solo, 18 coopératifs et 18 versus**. « Fortifié » ajoute des murs aux obstacles fixes. Survole une carte pour voir son paysage et, pour les secteurs d’expédition, son plan tactique. Passe de **Terrain libre** à **Fortifié** pour comparer les deux tracés avant de choisir la difficulté.
