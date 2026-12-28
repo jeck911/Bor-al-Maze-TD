@@ -1,30 +1,34 @@
 # BORÉAL · Expédition
 
-## Installer la bêta 0.1.5 sur Windows 64 bits
+## Installer la bêta 0.1.6 sur Windows 64 bits
 
 [![Première installation de BORÉAL](images/installation.png)](images/installation.png)
 
-Le lanceur installe la base **0.1.3** (environ **1,84 Go**), puis récupère les fichiers de la **0.1.5** à la première ouverture en ligne. Les fichiers à télécharger pour la mise à jour représentent environ **25,5 Mo** depuis la 0.1.3 et **468 ko** depuis la 0.1.4. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires sont sur le même disque. Pour une mise à jour, ferme d’abord le jeu et son lanceur.
+**[Télécharger BOREAL.exe pour Windows 64 bits](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/BOREAL.exe)** · 5 Mo
 
-| Ta situation | Fichier à lancer |
+| Ta situation | Marche à suivre |
 | --- | --- |
-| Première installation | Télécharge **[BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/BOREAL.exe)** (2,5 Mo). Garde le dossier proposé, généralement `C:\Program Files\BOREAL`, ou clique sur **Parcourir…** pour choisir un dossier vide. Choisis si tu veux un raccourci sur le Bureau et clique sur **Installer**. Une fois le jeu installé, clique sur **Jouer**. |
-| Tu as utilisé l’installateur Windows pour la **0.1.2** | **[Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe)** ajoute le lanceur et actualise les raccourcis. Tu conserves ton dossier actuel. Le jeu reste en 0.1.2 jusqu’à la première mise à jour en ligne. |
-| Installation hors ligne, version portable, autre version ou installation incomplète | **[Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe)** contient le jeu complet en version 0.1.3 et le lanceur. Ouvre ensuite le lanceur en ligne pour passer à la 0.1.5. Choisis un dossier réservé à BORÉAL ou conserve celui de l’installation précédente. |
+| Le jeu se lance encore tout seul | Ferme BORÉAL et ouvre la nouvelle version de **BOREAL.exe**. Clique sur **Mettre à jour le lanceur**. Seul le lanceur est remplacé. Tu gardes ton dossier, tes sauvegardes et tes raccourcis. |
+| Le lanceur affiche déjà les deux boutons | Ouvre le raccourci **BORÉAL**. **Jouer** démarre la version installée. **Mettre à jour** télécharge les fichiers modifiés puis revient au lanceur. |
+| Première installation | Ouvre **BOREAL.exe**, garde `C:\Program Files\BOREAL` ou choisis un dossier vide, puis clique sur **Installer**. Le raccourci Bureau est facultatif. Une fois le lanceur ouvert, choisis **Mettre à jour** pour récupérer la version actuelle, puis **Jouer**. |
+| Version Windows 0.1.2 | Lance [Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe) et ouvre le raccourci BORÉAL pour terminer cette première mise à jour. Ferme le jeu puis utilise le nouveau **BOREAL.exe** pour mettre le lanceur à niveau. |
+| Installation hors ligne | [Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe) contient le jeu de base 0.1.3. Exécute ensuite le nouveau **BOREAL.exe** pour remplacer l’ancien lanceur. |
 
-Windows peut demander une autorisation pour installer ou mettre à jour le jeu dans Program Files. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases). L’installation concerne ton compte Windows. Le raccourci sur le Bureau est facultatif.
+La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. La mise à jour du jeu vers la **0.1.6** représente environ **25,5 Mo** depuis la 0.1.3 ou **470 ko** depuis la 0.1.4 ou la 0.1.5.
+
+Dans Program Files, Windows peut demander une autorisation pour le jeu et une autre pour le lanceur. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases).
 
 ## Lancer le jeu et le mettre à jour
 
-[![Téléchargement des fichiers modifiés](images/lanceur.png)](images/lanceur.png)
+[![Les boutons Mettre à jour et Jouer dans le lanceur de BORÉAL](images/accueil-lanceur.png)](images/accueil-lanceur.png)
 
-Ouvre **BORÉAL** depuis le menu Démarrer ou lance **Lanceur-BOREAL.exe** dans le dossier du jeu. Le lanceur recherche une mise à jour et vérifie la signature du manifeste **Boreal.maj**. Si une nouvelle version est disponible, il télécharge et remplace uniquement les fichiers modifiés. Il démarre ensuite le jeu automatiquement.
+Ouvre **BORÉAL** depuis le menu Démarrer ou lance **Lanceur-BOREAL.exe** dans le dossier du jeu. Le lanceur vérifie automatiquement si une version est disponible. Le jeu et la mise à jour attendent ton choix.
 
-Si tu viens d’activer le lanceur sur la **0.1.2**, connecte ton PC à Internet et ouvre le raccourci **BORÉAL** pour terminer la mise à jour. Vérifie le numéro de version en bas du menu principal avant de rejoindre tes amis. Tous les joueurs et spectateurs doivent utiliser la même version.
+- **Jouer** ouvre la version installée, même si une mise à jour est proposée. Le solo reste disponible sans connexion.
+- **Mettre à jour** vérifie le manifeste signé et télécharge uniquement les fichiers qui ont changé. À la fin, clique sur **Jouer** quand tu es prêt. Si le jeu est déjà à jour, ce bouton relance la vérification.
+- Pour jouer ensemble, utilise la même version que tes partenaires. En bas du menu du jeu, **Rechercher une mise à jour** permet une nouvelle vérification. Si une mise à jour est disponible, **Ouvrir le lanceur** ferme le jeu et te ramène aux deux boutons.
 
-En bas du menu, clique sur **Rechercher une mise à jour** pour vérifier à nouveau. Si une version est disponible, **Mettre à jour et relancer** ouvre le lanceur puis ferme le jeu. Si le menu affiche **Voir la mise à jour**, le bouton ouvre la page GitHub. Télécharge l’installateur complet et ferme le jeu avant de l’exécuter.
-
-Tu peux jouer en solo hors ligne. La recherche des mises à jour sur GitHub est indépendante du partage des rapports de bêta.
+La recherche des mises à jour est indépendante du partage des rapports de bêta.
 
 ## Mesures de performance
 
