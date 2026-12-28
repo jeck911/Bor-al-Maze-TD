@@ -10,8 +10,8 @@ body:
     id: version
     attributes:
       label: Version de BORÉAL
-      description: Le numéro se trouve en bas du menu principal.
-      placeholder: "0.1.0"
+      description: Le numéro figure en bas du menu principal. Si l’installation bloque, indique le nom du fichier téléchargé.
+      placeholder: "0.1.3 ou BOREAL.exe"
     validations:
       required: true
   - type: dropdown
@@ -47,4 +47,4 @@ body:
     id: details
     attributes:
       label: Détails facultatifs
-      description: Pour les performances, indique la résolution, le préréglage graphique, la carte graphique et les FPS. En multijoueur, précise si tu hébergeais la partie.
+      description: Pour l’installation, précise l’étape et le message affiché en masquant les chemins personnels. Pour les performances, indique la résolution, le préréglage graphique, la carte graphique et les FPS. En multijoueur, précise si tu hébergeais la partie.

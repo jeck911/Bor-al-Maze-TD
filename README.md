@@ -5,11 +5,13 @@
 <h3 align="center">Chaque mur dessine le chemin de la prochaine vague.</h3>
 
 <p align="center">
-  <a href="https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/BOREAL.exe"><b>Télécharger BORÉAL pour Windows 64 bits</b></a>
+  <a href="https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/BOREAL.exe"><b>Télécharger le lanceur BORÉAL · Windows 64 bits · 2,5 Mo</b></a>
   &nbsp; · &nbsp; <a href="https://github.com/jeck911/Bor-al-Maze-TD/releases/latest">Notes de version</a>
   &nbsp; · &nbsp; <a href="GUIDE.md">Guide du jeu</a>
   &nbsp; · &nbsp; <a href="https://github.com/jeck911/Bor-al-Maze-TD/issues/new/choose">Donner un avis</a>
 </p>
+
+<p align="center">Choisis ton dossier et ton raccourci. Le jeu se télécharge quand tu cliques sur <b>Installer</b>.<br><a href="#installation-et-mises-à-jour">Tu as déjà la version 0.1.2 ?</a></p>
 
 [![Un convoi entre dans un labyrinthe de tours et de barrières sous le feu des défenses](images/combat.png)](GALERIE.md)
 
@@ -65,12 +67,12 @@ Le **Salon multijoueur** affiche séparément les personnes dans le salon et les
 
 <p align="center"><img src="images/installation.png" alt="Choix du dossier et du raccourci de BORÉAL" width="680"></p>
 
-Ferme le jeu et son lanceur avant de choisir ton téléchargement pour **Windows 64 bits**.
+Le premier téléchargement du jeu pèse environ **1,84 Go**. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires sont sur le même disque. Pour une mise à jour, ferme d’abord le jeu et son lanceur.
 
 | Ta situation | Fichier à lancer |
 | --- | --- |
-| Tu as utilisé l’installateur Windows pour la **0.1.2** | **[Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe)** ajoute le lanceur et actualise les raccourcis. Le jeu reste en 0.1.2 jusqu’à la première mise à jour en ligne. |
-| Première installation | Télécharge **[BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/BOREAL.exe)**. Garde le dossier proposé dans **Program Files** ou choisis un dossier vide. Sélectionne le raccourci Bureau si tu le souhaites et clique sur **Installer**. Le lanceur télécharge le jeu, vérifie les fichiers et installe BORÉAL. Clique ensuite sur **Jouer**. |
+| Première installation | Télécharge **[BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/BOREAL.exe)** (2,5 Mo). Garde le dossier proposé, généralement `C:\Program Files\BOREAL`, ou clique sur **Parcourir…** pour choisir un dossier vide. Choisis si tu veux un raccourci sur le Bureau et clique sur **Installer**. Une fois le jeu installé, clique sur **Jouer**. |
+| Tu as utilisé l’installateur Windows pour la **0.1.2** | **[Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe)** ajoute le lanceur et actualise les raccourcis. Tu conserves ton dossier actuel. Le jeu reste en 0.1.2 jusqu’à la première mise à jour en ligne. |
 | Installation hors ligne, version portable, autre version ou installation incomplète | **[Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/Installer-BOREAL.exe)** contient le jeu complet et le lanceur. Choisis un dossier réservé à BORÉAL ou conserve celui de l’installation précédente. |
 
 L’installation concerne ton compte Windows. Le raccourci sur le Bureau est facultatif. Windows peut demander une autorisation pour installer ou mettre à jour le jeu dans Program Files. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases).
