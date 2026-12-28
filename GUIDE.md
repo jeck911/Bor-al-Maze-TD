@@ -1,16 +1,16 @@
 # BORÉAL · Expédition
 
-## Installer la bêta 0.1.4 sur Windows 64 bits
+## Installer la bêta 0.1.5 sur Windows 64 bits
 
 [![Première installation de BORÉAL](images/installation.png)](images/installation.png)
 
-Le lanceur installe la base **0.1.3** (environ **1,84 Go**), puis récupère les fichiers de la **0.1.4** à la première ouverture en ligne. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires sont sur le même disque. Pour une mise à jour, ferme d’abord le jeu et son lanceur.
+Le lanceur installe la base **0.1.3** (environ **1,84 Go**), puis récupère les fichiers de la **0.1.5** à la première ouverture en ligne. Les fichiers à télécharger pour la mise à jour représentent environ **25,5 Mo** depuis la 0.1.3 et **468 ko** depuis la 0.1.4. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires sont sur le même disque. Pour une mise à jour, ferme d’abord le jeu et son lanceur.
 
 | Ta situation | Fichier à lancer |
 | --- | --- |
 | Première installation | Télécharge **[BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/BOREAL.exe)** (2,5 Mo). Garde le dossier proposé, généralement `C:\Program Files\BOREAL`, ou clique sur **Parcourir…** pour choisir un dossier vide. Choisis si tu veux un raccourci sur le Bureau et clique sur **Installer**. Une fois le jeu installé, clique sur **Jouer**. |
 | Tu as utilisé l’installateur Windows pour la **0.1.2** | **[Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe)** ajoute le lanceur et actualise les raccourcis. Tu conserves ton dossier actuel. Le jeu reste en 0.1.2 jusqu’à la première mise à jour en ligne. |
-| Installation hors ligne, version portable, autre version ou installation incomplète | **[Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe)** contient le jeu complet en version 0.1.3 et le lanceur. Ouvre ensuite le lanceur en ligne pour passer à la 0.1.4. Choisis un dossier réservé à BORÉAL ou conserve celui de l’installation précédente. |
+| Installation hors ligne, version portable, autre version ou installation incomplète | **[Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe)** contient le jeu complet en version 0.1.3 et le lanceur. Ouvre ensuite le lanceur en ligne pour passer à la 0.1.5. Choisis un dossier réservé à BORÉAL ou conserve celui de l’installation précédente. |
 
 Windows peut demander une autorisation pour installer ou mettre à jour le jeu dans Program Files. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases). L’installation concerne ton compte Windows. Le raccourci sur le Bureau est facultatif.
 
@@ -72,6 +72,9 @@ La minicarte montre les obstacles, les tours et le trajet initial ou modifié de
 - En partie, l’encadré du drone permet d’améliorer son moteur entre les vagues. Les trois achats coûtent 4, 12 puis 32 pièces et augmentent chacun la vitesse de travail de 15 points de pourcentage. Le bonus expire à la fin de la partie. Vérifie l’or restant avant d’acheter le premier palier.
 - Pose une Vigie contre une Gémeaux. Sélectionne l’une d’elles pour voir la liaison et son bonus de cadence de 12 %. Les contacts en diagonale comptent. Chaque famille indique son partenaire.
 - Améliore une tour puis sélectionne-la. Au rang II, choisis une spécialisation. Au rang III, le second choix dépend de la branche retenue. La barrière possède ses propres modules de soutien. Les décisions sont définitives pour cette construction.
+- **Spécialiser plusieurs tours.** Trace un cadre, maintiens **Maj** pour ajuster la sélection ou double-clique sur une tour pour sélectionner celles du même modèle et du même rang à l’écran. Vérifie le nom et le nombre de tours affichés avant de choisir. Avec trois Corrosion au rang II, un clic sur **Solvant** donne aux trois **28 % de corrosion en plus**.
+- Si plusieurs choix sont disponibles, les flèches font défiler les groupes par modèle et par branche. Seul le groupe affiché reçoit le bonus. Les tours en chantier ou en cours de vente sont ignorées. Un choix déjà effectué est définitif.
+- **En coopération, chacun gère ses défenses.** Même si vous partagez le secteur, le drone et le budget, seul le constructeur peut sélectionner, améliorer, spécialiser ou vendre sa tour et remplacer sa barrière.
 - Sur un boss, observe la turbine et le générateur. Les tirs fragilisent surtout le côté exposé. Chaque pièce perdue change le comportement du boss. Après la perte des deux, il va plus vite et subit davantage de dégâts.
 - Des événements temporaires modifient certaines vagues. L’encadré en jeu donne l’effet actif. En réseau, l’hôte effectue un seul tirage pour les deux camps.
 

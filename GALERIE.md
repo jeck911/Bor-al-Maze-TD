@@ -4,6 +4,12 @@
 
 Les captures viennent du jeu pendant le développement de la bêta. Certaines montrent les décors en caméra libre, interface masquée. Clique sur une image pour l’ouvrir en taille réelle.
 
+## Une sélection, plusieurs groupes
+
+Le message au centre confirme que trois Corrosion viennent de recevoir **Solvant**. En bas, les flèches affichent le deuxième groupe sur cinq. Une seule des onze tours attend ce choix du palier III.
+
+[![Choix du palier III dans une sélection mixte](images/modules.png)](images/modules.png)
+
 ## Au contact
 
 Dans ce virage, les véhicules traversent deux fois le champ de tir des mêmes tours. Les plus résistants doivent encore longer tout le rempart de droite.
