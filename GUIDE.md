@@ -1,6 +1,6 @@
 # BORÉAL · Expédition
 
-## Installer la bêta 0.1.6 sur Windows 64 bits
+## Installer la bêta 0.1.7 sur Windows 64 bits
 
 [![Première installation de BORÉAL](images/installation.png)](images/installation.png)
 
@@ -14,7 +14,7 @@
 | Version Windows 0.1.2 | Lance [Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe) et ouvre le raccourci BORÉAL pour terminer cette première mise à jour. Ferme le jeu puis utilise le nouveau **BOREAL.exe** pour mettre le lanceur à niveau. |
 | Installation hors ligne | [Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe) contient le jeu de base 0.1.3. Exécute ensuite le nouveau **BOREAL.exe** pour remplacer l’ancien lanceur. |
 
-La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. La mise à jour du jeu vers la **0.1.6** représente environ **25,5 Mo** depuis la 0.1.3 ou **470 ko** depuis la 0.1.4 ou la 0.1.5.
+La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. La mise à jour du jeu vers la **0.1.7** représente environ **96,4 Mo** depuis la 0.1.3 ou **94,1 Mo** depuis les versions 0.1.4 à 0.1.6.
 
 Dans Program Files, Windows peut demander une autorisation pour le jeu et une autre pour le lanceur. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases).
 
@@ -100,7 +100,7 @@ Le **Salon multijoueur** affiche séparément les personnes dans le salon et les
 2. À quatre, J1 et J3 forment le binôme bleu, J2 et J4 le jaune. Chaque binôme partage son budget, son drone et son secteur. Le premier pilote de chaque binôme personnalise son drone. En coop, tout le monde protège la même base. En versus, les deux binômes s’affrontent.
 3. Chaque joueur valide sa préparation. Utilise **Entrée** pour ouvrir le chat de partie. Hors classement, l’hôte peut y copier un code de spectateur une fois la partie commencée. Ce code est différent du code qui sert à rejoindre le groupe de joueurs.
 4. Pour observer, utilise **Rejoindre avec un code** et sélectionne **Spectateur · lecture seule**. Deux places d’observation sont prévues par partie amicale. Un spectateur ne construit pas, ne valide pas les vagues et ne reçoit aucun point. Après un premier départ en cours de partie, le code n’accepte plus de nouvel observateur.
-5. Dans le salon, **Classé · 1v1** choisit l’adversaire disponible le plus proche de ta cote. La saison change chaque trimestre. La cote commence à 1 000 points. Une victoire rapporte 20 points et une défaite en retire 20. Un nul ne change rien. Le Top 100 permanent compte tous les versus avec un barème distinct de +24 pour une victoire, +4 pour un nul et −12 pour une défaite.
+5. Dans le salon, **Classé · 1v1** choisit l’adversaire disponible le plus proche de ta cote. La saison change chaque trimestre. La cote commence à 1 000 points. Une victoire rapporte 20 points et une défaite en retire 20. Un nul ne change rien. Le Top 100 permanent compte les versus validés avec un barème distinct de +24 pour une victoire, +4 pour un nul et −12 pour une défaite.
 
 ### Recherche, chat et déconnexions
 
@@ -118,3 +118,25 @@ Une déconnexion ne déclenche plus de reconnexion automatique. Après le début
 Le profil, les récompenses et les replays restent sur le PC. Le choix de partage des rapports de bêta est distinct. Lis l’écran de consentement avant de rejoindre la bêta. Les rapports servent au diagnostic et à l’équilibrage.
 
 Si un ami utilise une autre version, invite-le à télécharger la même bêta avant de rejoindre le salon. Pour signaler un problème, ouvre [un ticket](https://github.com/jeck911/Bor-al-Maze-TD/issues/new/choose). Masque les pseudos et les codes de partie sur les captures. Garde les rapports et les journaux privés.
+
+
+## Classement du versus
+
+Pour trouver tes amis ou chercher un duel, utilisez tous la version 0.1.7. Les salons des versions précédentes restent séparés. Ton profil, ton expérience et ton historique restent disponibles. Les anciens points sont conservés à part et chaque joueur commence le nouveau classement à 1 000 points.
+
+| Résultat validé | Top 100 permanent | Cote de saison du duel classé |
+| --- | ---: | ---: |
+| Victoire | +24 | +20 |
+| Égalité | +4 | 0 |
+| Défaite | −12 | −20 |
+
+Seul le duel classé modifie la cote de saison. Elle repart à 1 000 au début de chaque trimestre, en temps universel. Le Top 100 permanent inclut aussi les rencontres amicales et le 2 contre 2. Il conserve les joueurs déconnectés et s’ouvre depuis le salon multijoueur.
+
+Le serveur vérifie les participants et compare les bilans. Le camp ayant le plus de PV gagne. En cas d’égalité de PV, le camp qui a subi le moins de brèches l’emporte. Si les deux mesures sont égales, la partie est nulle.
+
+- **Validation en attente** indique que le serveur attend encore un ou plusieurs résultats. Laisse le jeu ouvert quelques secondes, puis actualise le Top 100.
+- **Résultats divergents** indique que les joueurs ont envoyé des bilans différents. La partie ne rapporte aucun point.
+- Un forfait peut décider de la victoire à l’écran. Pour qu’il compte au classement, tous les participants doivent confirmer le même départ. Une déconnexion sans confirmation peut donc laisser les points inchangés.
+- Si ta cote est indisponible, utilise **Actualiser ma cote** avant de relancer la recherche.
+
+La validation enregistre les identifiants de jeu, le pseudo, les statistiques de versus et les confirmations de manche nécessaires au calcul du classement. Le Top 100 affiche les pseudos et les statistiques. Le partage facultatif des rapports de bêta reste indépendant du classement.

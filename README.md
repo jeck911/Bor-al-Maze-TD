@@ -41,7 +41,13 @@
 
 **Pour jouer entre amis**, ouvre **Salon multijoueur**, choisis le nombre de joueurs, crée une partie et envoie le code en privé. Les autres choisissent **Rejoindre avec un code**. La carte se charge quand le groupe est complet. Chaque joueur confirme sa préparation avant la première vague.
 
-### Dans la bêta 0.1.6
+### Dans la bêta 0.1.7
+
+**Un nouveau classement pour le versus.** Après chaque partie, le serveur compare les bilans des joueurs et calcule les points. Le Top 100 et la cote de saison démarrent à 1 000 points pour tous. Les anciens résultats restent dans ton historique. [Comprendre les règles du classement](GUIDE.md#classement-du-versus)
+
+**Pour jouer ensemble, passez tous en 0.1.7.** Les salons de l’ancienne version restent séparés. Ouvre le lanceur, clique sur **Mettre à jour**, puis sur **Jouer**.
+
+**Des combats plus lisibles.** Les tirs suivent les canons et les ondes de choc épousent le terrain. La pluie et le vent modifient les impacts. Trois morceaux rejoignent la bande originale, avec une version calme pour la construction et une autre pour l’assaut.
 
 **Le lanceur attend ton choix.** Clique sur **Jouer** pour démarrer la version installée ou sur **Mettre à jour** pour télécharger les nouveautés. Le jeu reste fermé après la mise à jour, jusqu’à ton clic sur **Jouer**.
 
@@ -55,7 +61,7 @@ Les convois maritimes de Néréide longent désormais les terminaux de fret. Sur
 
 **Alt + Tab laisse la partie avancer**, en solo et en multijoueur. Pour interrompre une partie solo, ouvre le menu **Partie**. Tous les joueurs et spectateurs doivent avoir la même version.
 
-### En ligne dans la bêta 0.1.6
+### En ligne dans la bêta 0.1.7
 
 Le **Salon multijoueur** affiche séparément les personnes dans le salon et les **parties en cours**. L’onglet **Publiques** liste les parties ouvertes qui attendent des joueurs. Une déconnexion ne déclenche plus de reconnexion automatique. Après le début de la partie, une place de joueur libérée ne peut pas être reprise par code.
 
@@ -109,7 +115,7 @@ Pour comparer ton PC, appuie sur **F3** en partie. Dans **Réglages → Graphism
 | Version Windows 0.1.2 | Lance [Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe) et ouvre le raccourci BORÉAL pour terminer cette première mise à jour. Ferme le jeu puis utilise le nouveau **BOREAL.exe** pour mettre le lanceur à niveau. |
 | Installation hors ligne | [Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe) contient le jeu de base 0.1.3. Exécute ensuite le nouveau **BOREAL.exe** pour remplacer l’ancien lanceur. |
 
-La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. La mise à jour du jeu vers la **0.1.6** représente environ **25,5 Mo** depuis la 0.1.3 ou **470 ko** depuis la 0.1.4 ou la 0.1.5.
+La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. La mise à jour du jeu vers la **0.1.7** représente environ **96,4 Mo** depuis la 0.1.3 ou **94,1 Mo** depuis les versions 0.1.4 à 0.1.6.
 
 Dans Program Files, Windows peut demander une autorisation pour le jeu et une autre pour le lanceur. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases).
 
