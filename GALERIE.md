@@ -1,0 +1,55 @@
+[← Retour à BORÉAL](README.md) · [Guide du jeu](GUIDE.md)
+
+# De la première barrière à la dernière vague
+
+Les captures viennent du jeu pendant le développement de la bêta. Certaines montrent les décors en caméra libre, interface masquée. Clique sur une image pour l’ouvrir en taille réelle.
+
+## Au contact
+
+Dans ce virage, les véhicules traversent deux fois le champ de tir des mêmes tours. Les plus résistants doivent encore longer tout le rempart de droite.
+
+[![Le convoi pris sous le feu dans un virage serré](images/convoi.png)](images/convoi.png)
+
+[![Défense de la porte par plusieurs rangées de tours et de remparts](images/combat.png)](images/combat.png)
+
+## Du haut de la forteresse
+
+La vue rapprochée révèle les deux fûts du canon, les plaques de blindage et les points d’attache de la tourelle. Plus loin, les transports survolent les quartiers de la vallée.
+
+[![Tourelle à deux canons sur sa plateforme de défense](images/mecanique.png)](images/mecanique.png)
+
+[![Défense de la forteresse au-dessus des tours d’habitation enneigées](images/quartier.png)](images/quartier.png)
+
+## Au poste de commande
+
+Sur **Minuit sur Vesta**, la minicarte indique le trajet jusqu’à la base. Le bandeau inférieur regroupe les défenses et leurs rangs. La touche **Tab** change de page de construction.
+
+[![Interface de construction et de suivi de la vague sur Minuit sur Vesta](images/interface.png)](images/interface.png)
+
+## Carnet d’expédition
+
+### Plateforme Néréide
+
+[![Derrick, grue et poste de contrôle sous la pluie](images/nereide.png)](images/nereide.png)
+
+### Minuit sur Vesta
+
+[![Tours aux fenêtres éclairées et reflets au sol](images/vesta.png)](images/vesta.png)
+
+### Bastion Sirocco
+
+[![Installations radar du secteur désertique](images/sirocco.png)](images/sirocco.png)
+
+### La Mine d’Io
+
+[![Cristaux roses et station minière](images/io.png)](images/io.png)
+
+### Caldeira
+
+[![Échangeurs et passerelles au-dessus de la roche en fusion](images/caldeira.png)](images/caldeira.png)
+
+### Station Polaire
+
+[![L’observatoire sous les aurores boréales](images/polaire.png)](images/polaire.png)
+
+[Retour à la page du jeu](README.md) · [Télécharger la dernière version](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest)

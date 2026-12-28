@@ -1,0 +1,21 @@
+name: Proposer une amélioration
+description: Donne ton avis sur une carte, une tour, l’équilibrage ou les menus.
+title: "[Idée] "
+body:
+  - type: markdown
+    attributes:
+      value: Ce ticket est public. Ne partage pas de données personnelles ni de code de partie.
+  - type: input
+    id: sujet
+    attributes:
+      label: Quel élément du jeu veux-tu améliorer ?
+      placeholder: "Les premiers virages dans le tutoriel"
+    validations:
+      required: true
+  - type: textarea
+    id: proposition
+    attributes:
+      label: Que changerais-tu ?
+      description: Raconte un exemple de ta partie et le changement qui te semblerait utile.
+    validations:
+      required: true

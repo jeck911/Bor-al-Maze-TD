@@ -1,0 +1,50 @@
+name: Signaler un problème
+description: Aide-nous à reproduire un bug ou une baisse de performances.
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Ce ticket sera **public**. Masque les pseudos, les codes de salon et les identifiants. Ne joins aucun rapport de bêta ni journal brut.
+  - type: input
+    id: version
+    attributes:
+      label: Version de BORÉAL
+      description: Le numéro se trouve en bas du menu principal.
+      placeholder: "0.1.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Où le problème apparaît-il ?
+      options:
+        - Installation ou mise à jour
+        - Menu ou réglages
+        - Tutoriel
+        - Solo
+        - Salon
+        - Coopération
+        - Versus
+        - Classé
+        - Spectateur ou replay
+        - Autre
+    validations:
+      required: true
+  - type: input
+    id: carte
+    attributes:
+      label: Carte, difficulté et numéro de vague
+      placeholder: "Station Polaire, fortifié, moyen, vague 8"
+  - type: textarea
+    id: bug
+    attributes:
+      label: Que s’est-il passé et comment le reproduire ?
+      description: Décris tes actions, le résultat attendu et ce que tu as vu. Une capture sans information personnelle peut aider.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Détails facultatifs
+      description: Pour les performances, indique la résolution, le préréglage graphique, la carte graphique et les FPS. En multijoueur, précise si tu hébergeais la partie.

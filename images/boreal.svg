@@ -1,0 +1,32 @@
+<svg viewBox="0 0 1200 194" width="1200" height="194" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="BORÉAL · Maze TD · Bêta PC">
+  <defs>
+    <linearGradient id="carbon" x2="1" y2=".15"><stop stop-color="#06111f"/><stop stop-color="#0c2535" offset=".67"/><stop stop-color="#05121c" offset="1"/></linearGradient>
+    <linearGradient id="ice" x2="0" y2="1"><stop stop-color="#f6fdff"/><stop offset="1" stop-color="#b2e5ee"/></linearGradient>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#40788b" stroke-opacity=".33" fill="none"/></pattern>
+    <pattern id="ticks" width="14" height="14" patternUnits="userSpaceOnUse"><path d="M1 0v6" stroke="#85e2eb" stroke-opacity=".38"/></pattern>
+  </defs>
+  <path fill="url(#carbon)" d="M0 0H1200V194H0Z"/>
+  <path d="M589 194 783 0H1200V194Z" fill="url(#grid)"/>
+  <g transform="translate(46 38)">
+    <path d="M51 1 101 30V88L51 117 1 88V30Z" fill="#092d40" stroke="#5fe9f6" stroke-width="3"/>
+    <path fill="#77ecff" d="M14 55 51 30 88 55V70L51 45 14 70Z"/>
+    <path fill="#31bccf" d="M14 80 51 55 88 80V91L51 69 14 91Z"/>
+    <path d="M44 5 51 1 58 5" stroke="#ecfeff" stroke-width="4" fill="none"/>
+  </g>
+  <g font-family="Segoe UI,Arial,sans-serif" font-weight="bold">
+    <text x="187" y="54" fill="#63dce8" font-size="17" letter-spacing="6">MAZE   /   TD</text>
+    <text x="182" y="140" fill="url(#ice)" font-size="89" letter-spacing="8">BORÉAL</text>
+  </g>
+  <path d="M737 22H1193M3 176H584" stroke="url(#ice)" stroke-width="1" opacity=".2"/>
+  <path d="M788 0H1190V14H788ZM10 182H560V194H10Z" fill="url(#ticks)"/>
+  <g fill="none" stroke-linejoin="round">
+    <path d="M651 192 787 56H977L1019 98H1200M719 194 816 97H874L932 155H1116L1158 113H1200" stroke="#1d4050" stroke-width="14"/>
+    <path d="M671 174 789 56H977L1019 98H1200M719 194 816 97H874L932 155H1116L1158 113H1200" stroke="#4993a2" stroke-width="1.2"/>
+    <path d="M630 156H714L792 78H949L1005 134H1100L1185 49" stroke="#ffae58" stroke-width="3.5"/>
+    <path d="M836 70 844 78 836 86M1048 126 1056 134 1048 142" stroke="#ffcc83" stroke-width="4"/>
+    <g stroke="#76eef2" stroke-width="3" fill="#092a39"><circle cx="630" cy="156" r="8"/><circle cx="1185" cy="49" r="8"/></g>
+  </g>
+  <path d="M999 32H1130L1144 46V71H999Z" fill="#94f3ff"/>
+  <text x="1071" y="59" text-anchor="middle" font-family="Segoe UI,Arial,sans-serif" font-weight="700" font-size="19" letter-spacing="3" fill="#071a29">BÊTA PC</text>
+  <path fill="#ff9c41" d="M0 0H144L134 5H0ZM1200 194H1084L1094 189H1200Z"/>
+</svg>

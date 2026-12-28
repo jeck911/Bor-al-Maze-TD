@@ -1,0 +1,10 @@
+# Dépôt public réservé aux documents et aux captures de BORÉAL.
+*
+!/.github/
+!/.github/ISSUE_TEMPLATE/
+!/.github/ISSUE_TEMPLATE/*.yml
+!/images/
+!/images/*.svg
+!/images/*.png
+!/*.md
+!/.gitignore
