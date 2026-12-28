@@ -32,6 +32,10 @@ Le soleil et la météo évoluent au cours de la partie. L’intensité des pré
 - Sur un boss, observe la turbine et le générateur. Les tirs fragilisent surtout le côté exposé. Chaque pièce perdue change le comportement du boss. Après la perte des deux, il va plus vite et subit davantage de dégâts.
 - Des événements temporaires modifient certaines vagues. L’encadré en jeu donne l’effet actif. En réseau, l’hôte effectue un seul tirage pour les deux camps.
 
+## Dernière vague en solo
+
+À la vague 40, empêche **Noyau Zéro** de traverser ta défense. S’il passe, la partie est perdue même si la base a encore des points de vie. Détruis-le pour gagner et entrer dans la ruée bonus. L’objectif devient alors de tenir le plus longtemps possible. La chute de la base pendant cette ruée ne retire pas ta victoire.
+
 ## Progression et replays
 
 **Profil et arsenal → Progression** regroupe l’expérience, les six succès, le défi quotidien et le défi hebdomadaire. Le jour change à minuit UTC. La semaine commence le lundi à minuit UTC. Termine 45 vagues sur la semaine pour obtenir 420 XP. Les succès débloquent aussi des livrées solo.
