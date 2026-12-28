@@ -97,6 +97,8 @@ Ces deux configurations sont des **objectifs de bêta à confirmer**. Les mesure
 | Système conseillé | Windows 11 64 bits | Windows 11 64 bits |
 | Stockage libre à l’installation | 5,2 Go sur le même disque | 6 Go sur SSD |
 
+**Bêta 0.1.7 en forte charge** · Sur Minuit sur Vesta, avec 376 tours et plus de 520 unités, la moyenne atteint **72,4 FPS** en Performance, **60,0** en Équilibré et **56,7** en Élevé. Ces mesures en 1080p hors écran, sans interface complète ni V-Sync, ont été réalisées sur un Core i7-14700KF avec une RTX 4070 Ti SUPER et 32 Go de RAM. Pour garder une marge au-dessus de 60 FPS dans cette scène, choisis **Performance**. [Consulter le protocole et les résultats](GUIDE.md#mesures-de-performance).
+
 **Mesure sur Minuit sur Vesta, avec interface** · 239 / 224 / 212 FPS en moyenne sur les profils Performance, Équilibré et Élevé, dans cet ordre. Test court de la 0.1.3 en 1080p sur Core i7-14700KF, RTX 4070 Ti SUPER et 32 Go de RAM, avec 154 tours, une centaine d’ennemis et la météo active. V-Sync désactivée et cadence illimitée. [Voir les mesures sur six cartes](GUIDE.md#mesures-de-performance).
 
 Pour comparer ton PC, appuie sur **F3** en partie. Dans **Réglages → Graphismes**, coupe la synchronisation verticale et choisis la cadence sans limite le temps du test. Indique ta configuration, le profil, la carte, la vague et les FPS dans [ton retour de bêta](https://github.com/jeck911/Bor-al-Maze-TD/issues/new?template=probleme.yml).

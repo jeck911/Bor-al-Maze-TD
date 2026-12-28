@@ -34,6 +34,22 @@ La recherche des mises à jour est indépendante du partage des rapports de bêt
 
 [Configurations PC visées pour la bêta](README.md#configuration-pc)
 
+### Bêta 0.1.7 en forte charge
+
+Sur **Minuit sur Vesta**, le scénario automatisé déploie 376 tours et 522 unités. Pendant la mesure, l’effectif passe de 524 à 532 unités. Chaque profil est mesuré sur 720 images après 90 images de chauffe, en 1 920 × 1 080 sous Direct3D 12, V-Sync désactivée. La caméra rend la scène hors écran sans l’interface complète. La charge et le cadrage diffèrent de ceux des anciens tests.
+
+| Profil | FPS moyens | Temps par image au 99ᵉ centile | FPS moyens avec 4 processeurs logiques | 99ᵉ centile avec cette limite |
+| --- | ---: | ---: | ---: | ---: |
+| Performance | 72,4 | 16,04 ms | 65,8 | 17,24 ms |
+| Équilibré | 60,0 | 19,43 ms | 58,0 | 19,89 ms |
+| Élevé | 56,7 | 19,98 ms | 54,3 | 22,13 ms |
+
+Le 99ᵉ centile correspond au temps que 99 % des images respectent ou améliorent. À 60 FPS, chaque image dispose d’environ 16,67 ms. **Performance** offre le plus de marge dans cette scène. Une moyenne de 60 FPS peut masquer des ralentissements ponctuels.
+
+Les deux séries utilisent le même Core i7-14700KF, une GeForce RTX 4070 Ti SUPER et 32 Go de mémoire. Pour la seconde série, seul le processus de test a été limité à quatre processeurs logiques et deux threads de travail Unity. Les performances sur les configurations minimales restent à vérifier sur le matériel concerné.
+
+### Mesures historiques de la 0.1.3
+
 Tests locaux de BORÉAL 0.1.3 sous Windows 11 avec un Core i7-14700KF, une GeForce RTX 4070 Ti SUPER et 32 Go de mémoire. Affichage en 1 920 × 1 080, Direct3D 12, météo active, audio coupé, V-Sync désactivée et aucune limite de FPS. Les profils modulent la résolution interne du rendu 3D à 72 %, 86 % et 100 % par axe.
 
 Sur **Minuit sur Vesta**, le jeu en fenêtre avec l’interface complète a donné **239 / 224 / 212 FPS** en moyenne, respectivement en Performance, Équilibré et Élevé. Chaque échantillon dure environ 2,15 secondes après stabilisation du rendu.
