@@ -22,13 +22,19 @@ La vue rapprochée révèle les deux fûts du canon, les plaques de blindage et 
 
 ## Au poste de commande
 
-Sur **Minuit sur Vesta**, la minicarte indique le trajet jusqu’à la base. Le bandeau inférieur regroupe les défenses et leurs rangs. La touche **Tab** change de page de construction.
+Sur **Plateforme Néréide**, la minicarte superpose le trajet des vagues à une vue du terrain. Le cadre blanc suit la caméra. Le bandeau inférieur regroupe les défenses et leurs rangs. La touche **Tab** change de page de construction.
 
-[![Interface de construction et de suivi de la vague sur Minuit sur Vesta](images/interface.png)](images/interface.png)
+[![Interface de construction et de suivi de la vague sur Néréide](images/commandes.png)](images/commandes.png)
 
 ## Carnet d’expédition
 
 ### Plateforme Néréide
+
+Au nord, un cargo passe devant les grues du terminal. À l’est, les conduites traversent la baie jusqu’aux unités de traitement.
+
+[![Cargo entre la digue et le terminal nord](images/terminal.png)](images/terminal.png)
+
+[![Quartier portuaire et conduites de la baie](images/quais.png)](images/quais.png)
 
 [![Derrick, grue et poste de contrôle sous la pluie](images/nereide.png)](images/nereide.png)
 

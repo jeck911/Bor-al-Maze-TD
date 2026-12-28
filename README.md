@@ -41,7 +41,15 @@
 
 **Pour jouer entre amis**, ouvre **Salon multijoueur**, choisis le nombre de joueurs, crée une partie et envoie le code en privé. Les autres choisissent **Rejoindre avec un code**. La carte se charge quand le groupe est complet. Chaque joueur confirme sa préparation avant la première vague.
 
-### En ligne dans la bêta 0.1.3
+### Dans la bêta 0.1.4
+
+Les convois maritimes de Néréide longent désormais les terminaux de fret. Sur les autres cartes, des ateliers bordent les routes et des installations occupent les hauteurs. La minicarte montre le terrain, le trajet des vagues et la zone visible à l’écran.
+
+[![Le port de Néréide, ses grues et le cargo en approche](images/terminal.png)](GALERIE.md)
+
+**Alt + Tab laisse la partie avancer**, en solo et en multijoueur. Pour interrompre une partie solo, ouvre le menu **Partie**. Tous les joueurs et spectateurs doivent avoir la même version.
+
+### En ligne dans la bêta 0.1.4
 
 Le **Salon multijoueur** affiche séparément les personnes dans le salon et les **parties en cours**. L’onglet **Publiques** liste les parties ouvertes qui attendent des joueurs. Une déconnexion ne déclenche plus de reconnexion automatique. Après le début de la partie, une place de joueur libérée ne peut pas être reprise par code.
 
@@ -85,13 +93,13 @@ Pour comparer ton PC, appuie sur **F3** en partie. Dans **Réglages → Graphism
 
 <p align="center"><img src="images/installation.png" alt="Choix du dossier et du raccourci de BORÉAL" width="680"></p>
 
-Le premier téléchargement du jeu pèse environ **1,84 Go**. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires sont sur le même disque. Pour une mise à jour, ferme d’abord le jeu et son lanceur.
+Le lanceur installe la base **0.1.3** (environ **1,84 Go**), puis récupère les fichiers de la **0.1.4** à la première ouverture en ligne. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires sont sur le même disque. Pour une mise à jour, ferme d’abord le jeu et son lanceur.
 
 | Ta situation | Fichier à lancer |
 | --- | --- |
 | Première installation | Télécharge **[BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/BOREAL.exe)** (2,5 Mo). Garde le dossier proposé, généralement `C:\Program Files\BOREAL`, ou clique sur **Parcourir…** pour choisir un dossier vide. Choisis si tu veux un raccourci sur le Bureau et clique sur **Installer**. Une fois le jeu installé, clique sur **Jouer**. |
 | Tu as utilisé l’installateur Windows pour la **0.1.2** | **[Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe)** ajoute le lanceur et actualise les raccourcis. Tu conserves ton dossier actuel. Le jeu reste en 0.1.2 jusqu’à la première mise à jour en ligne. |
-| Installation hors ligne, version portable, autre version ou installation incomplète | **[Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/Installer-BOREAL.exe)** contient le jeu complet et le lanceur. Choisis un dossier réservé à BORÉAL ou conserve celui de l’installation précédente. |
+| Installation hors ligne, version portable, autre version ou installation incomplète | **[Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe)** contient le jeu complet en version 0.1.3 et le lanceur. Ouvre ensuite le lanceur en ligne pour passer à la 0.1.4. Choisis un dossier réservé à BORÉAL ou conserve celui de l’installation précédente. |
 
 L’installation concerne ton compte Windows. Le raccourci sur le Bureau est facultatif. Windows peut demander une autorisation pour installer ou mettre à jour le jeu dans Program Files. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases).
 

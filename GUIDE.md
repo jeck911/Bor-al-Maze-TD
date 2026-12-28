@@ -1,16 +1,16 @@
 # BORÉAL · Expédition
 
-## Installer la bêta 0.1.3 sur Windows 64 bits
+## Installer la bêta 0.1.4 sur Windows 64 bits
 
 [![Première installation de BORÉAL](images/installation.png)](images/installation.png)
 
-Le premier téléchargement du jeu pèse environ **1,84 Go**. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires sont sur le même disque. Pour une mise à jour, ferme d’abord le jeu et son lanceur.
+Le lanceur installe la base **0.1.3** (environ **1,84 Go**), puis récupère les fichiers de la **0.1.4** à la première ouverture en ligne. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires sont sur le même disque. Pour une mise à jour, ferme d’abord le jeu et son lanceur.
 
 | Ta situation | Fichier à lancer |
 | --- | --- |
 | Première installation | Télécharge **[BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/BOREAL.exe)** (2,5 Mo). Garde le dossier proposé, généralement `C:\Program Files\BOREAL`, ou clique sur **Parcourir…** pour choisir un dossier vide. Choisis si tu veux un raccourci sur le Bureau et clique sur **Installer**. Une fois le jeu installé, clique sur **Jouer**. |
 | Tu as utilisé l’installateur Windows pour la **0.1.2** | **[Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe)** ajoute le lanceur et actualise les raccourcis. Tu conserves ton dossier actuel. Le jeu reste en 0.1.2 jusqu’à la première mise à jour en ligne. |
-| Installation hors ligne, version portable, autre version ou installation incomplète | **[Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/Installer-BOREAL.exe)** contient le jeu complet et le lanceur. Choisis un dossier réservé à BORÉAL ou conserve celui de l’installation précédente. |
+| Installation hors ligne, version portable, autre version ou installation incomplète | **[Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe)** contient le jeu complet en version 0.1.3 et le lanceur. Ouvre ensuite le lanceur en ligne pour passer à la 0.1.4. Choisis un dossier réservé à BORÉAL ou conserve celui de l’installation précédente. |
 
 Windows peut demander une autorisation pour installer ou mettre à jour le jeu dans Program Files. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases). L’installation concerne ton compte Windows. Le raccourci sur le Bureau est facultatif.
 
@@ -63,6 +63,10 @@ Ouvre **Un joueur**. La sélection s’ouvre sur les six nouveautés. Les flèch
 Le soleil et la météo évoluent au cours de la partie. L’intensité des précipitations et la couleur du ciel dépendent du secteur. Les explosions projettent des débris et agitent les herbes là où elles poussent. Dans **Réglages → Graphismes → Ambiance**, choisis si tu veux la météo et le trafic aérien, puis clique sur **Appliquer**. Tu peux changer ce réglage en cours de partie. Le réglage de volume des unités agit sur les ambiances. Le volume général agit sur l’ensemble.
 
 ## Construire et combattre
+
+**La partie continue quand tu changes de fenêtre**, même en solo. Pour une pause en solo, ouvre **Partie** ou appuie sur **Échap**. En multijoueur, ouvrir ton menu laisse la partie avancer pour tous. Si tu changes de fenêtre pendant que tu traces une rangée, le jeu annule le tracé en cours. Le drone termine les ordres déjà validés.
+
+La minicarte montre les obstacles, les tours et le trajet initial ou modifié des vagues. Le cadre blanc représente la zone que tu regardes. La touche **M** donne la vue d’ensemble. Les balises de zone Cadence, Cryo et Collecte ont été retirées.
 
 - Dans **Profil et arsenal → Arsenal**, choisis le drone et sa finition. Luciole est disponible dès le début, Manta au niveau 3 et Scarabée au niveau 6. Les trois châssis ont les mêmes performances.
 - En partie, l’encadré du drone permet d’améliorer son moteur entre les vagues. Les trois achats coûtent 4, 12 puis 32 pièces et augmentent chacun la vitesse de travail de 15 points de pourcentage. Le bonus expire à la fin de la partie. Vérifie l’or restant avant d’acheter le premier palier.
