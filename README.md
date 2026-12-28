@@ -5,7 +5,7 @@
 <h3 align="center">Chaque mur dessine le chemin de la prochaine vague.</h3>
 
 <p align="center">
-  <a href="https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/Installer-BOREAL.exe"><b>Télécharger BORÉAL pour Windows 64 bits</b></a>
+  <a href="https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/BOREAL.exe"><b>Télécharger BORÉAL pour Windows 64 bits</b></a>
   &nbsp; · &nbsp; <a href="https://github.com/jeck911/Bor-al-Maze-TD/releases/latest">Notes de version</a>
   &nbsp; · &nbsp; <a href="GUIDE.md">Guide du jeu</a>
   &nbsp; · &nbsp; <a href="https://github.com/jeck911/Bor-al-Maze-TD/issues/new/choose">Donner un avis</a>
@@ -36,7 +36,20 @@
 | Duel classé | 1 contre 1 | Affronte un adversaire de ta saison sur une carte tirée au sort. |
 | Spectateur | Jusqu’à 2 observateurs | Rejoins une partie amicale par code et suis les deux camps. |
 
-**Pour jouer entre amis**, ouvre le salon multijoueur, choisis le nombre de joueurs, crée une partie et envoie le code en privé. Les autres choisissent **Rejoindre par code**. Chaque joueur confirme sa préparation avant le départ. L’hôte doit rester connecté.
+**Pour jouer entre amis**, ouvre **Salon multijoueur**, choisis le nombre de joueurs, crée une partie et envoie le code en privé. Les autres choisissent **Rejoindre avec un code**. La carte se charge quand le groupe est complet. Chaque joueur confirme sa préparation avant la première vague.
+
+### En ligne dans la bêta 0.1.3
+
+Le **Salon multijoueur** affiche séparément les personnes dans le salon et les **parties en cours**. L’onglet **Publiques** liste les parties ouvertes qui attendent des joueurs. Une déconnexion ne déclenche plus de reconnexion automatique. Après le début de la partie, une place de joueur libérée ne peut pas être reprise par code.
+
+- **Groupe privé.** Les joueurs attendent dans Unity Lobby. Le jeu ouvre la liaison Relay quand le groupe est complet. Le chat de partie utilise le groupe privé, avec un retour automatique sur Relay en cas de panne du canal de discussion. Les commandes, les vagues et les résultats restent synchronisés en temps réel.
+- **Duel classé.** Le jeu recherche la cote de saison la plus proche, au-dessus ou en dessous. À écart égal, le joueur qui attend depuis le plus longtemps est prioritaire. Il n’y a pas de limite d’écart. Si peu de joueurs cherchent un duel, les niveaux peuvent donc être très différents.
+- **Départ de l’hôte.** La partie en cours s’arrête pour tout le monde, en coopération comme en versus. Un message annonce le retour au salon. Aucun vainqueur n’est désigné.
+- **Départ d’un invité en coopération.** Les autres continuent sans attendre sa validation. Ses tours, ses chantiers et sa part des ennemis présents ou à venir sont retirés. Ce retrait ne rapporte ni or ni élimination. Tes propres défenses restent en place.
+- **Départ d’un invité en versus.** Son équipe perd par forfait, en 1 contre 1 comme en 2 contre 2. Le départ d’un spectateur ne décide pas du résultat.
+- **Latence élevée.** Si tu rejoins une partie et que ta latence dépasse 500 ms pendant 5 secondes, un décompte apparaît. Si elle reste au-dessus de ce seuil pendant **15 secondes au total**, tu retournes au salon. Les règles de départ de ton mode s’appliquent. Le décompte s’annule si ta latence retombe à 500 ms ou moins.
+
+[Consulter les règles du multijoueur](GUIDE.md#jouer-à-plusieurs)
 
 ## Six destinations d’Expédition
 
@@ -50,9 +63,21 @@
 
 ## Installation et mises à jour
 
-Télécharge **[Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/Installer-BOREAL.exe)**. Ferme le jeu, lance l’installateur et retrouve **BORÉAL** dans le menu Démarrer. L’installation concerne ton compte Windows. Le raccourci sur le Bureau est facultatif. L’installateur de cette bêta ne possède pas de signature numérique.
+<p align="center"><img src="images/installation.png" alt="Choix du dossier et du raccourci de BORÉAL" width="680"></p>
 
-Le menu principal vérifie les versions publiées sur ce dépôt. Le bouton de mise à jour ouvre la page de téléchargement. Tu gardes la main sur l’installation. En multijoueur, utilise la même version que tes amis. Les archives générées par GitHub sous le nom « Source code » contiennent la documentation et les images du dépôt. Le jeu se trouve dans les [fichiers de la version](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest).
+Ferme le jeu et son lanceur avant de choisir ton téléchargement pour **Windows 64 bits**.
+
+| Ta situation | Fichier à lancer |
+| --- | --- |
+| Tu as utilisé l’installateur Windows pour la **0.1.2** | **[Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe)** ajoute le lanceur et actualise les raccourcis. Le jeu reste en 0.1.2 jusqu’à la première mise à jour en ligne. |
+| Première installation | Télécharge **[BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/BOREAL.exe)**. Garde le dossier proposé dans **Program Files** ou choisis un dossier vide. Sélectionne le raccourci Bureau si tu le souhaites et clique sur **Installer**. Le lanceur télécharge le jeu, vérifie les fichiers et installe BORÉAL. Clique ensuite sur **Jouer**. |
+| Installation hors ligne, version portable, autre version ou installation incomplète | **[Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/Installer-BOREAL.exe)** contient le jeu complet et le lanceur. Choisis un dossier réservé à BORÉAL ou conserve celui de l’installation précédente. |
+
+L’installation concerne ton compte Windows. Le raccourci sur le Bureau est facultatif. Windows peut demander une autorisation pour installer ou mettre à jour le jeu dans Program Files. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases).
+
+Ouvre **BORÉAL** depuis le menu Démarrer ou lance **Lanceur-BOREAL.exe** dans le dossier du jeu. Le lanceur recherche une mise à jour et vérifie la signature du manifeste **Boreal.maj**. Si une nouvelle version est disponible, il télécharge et remplace uniquement les fichiers modifiés. Il démarre ensuite le jeu automatiquement.
+
+Dans le menu principal, **Rechercher une mise à jour** permet de relancer la vérification. Si une nouvelle version est proposée, choisis **Mettre à jour et relancer**. En ligne, joueurs et spectateurs doivent utiliser la même version. Les archives « Source code » générées par GitHub contiennent la documentation et les images du dépôt.
 
 ## Participer à la bêta
 

@@ -1,12 +1,28 @@
 # BORÉAL · Expédition
 
-Sur Windows 64 bits, lance **Installer-BOREAL.exe** puis ouvre **BORÉAL** depuis le menu Démarrer. Avec l’archive portable, extrais tout le dossier puis ouvre **Maze TD.exe**. Tous les participants doivent utiliser la même version.
+## Installer la bêta 0.1.3
 
-## Mises à jour
+[![Téléchargement des fichiers modifiés](images/lanceur.png)](images/lanceur.png)
 
-Au premier passage au menu, le jeu consulte la liste publique des versions sur [GitHub](https://github.com/jeck911/Bor-al-Maze-TD/releases). Cette requête est indépendante du partage des rapports. Elle ne contient ni ton pseudo ni tes résultats. Tu peux relancer la recherche en bas du menu principal. Si une mise à jour est disponible, clique sur **Voir la mise à jour**, ferme le jeu et lance le nouvel installateur. Celui-ci se télécharge depuis la page de la version. Le jeu ne télécharge et n’exécute aucun programme tout seul.
+Ferme le jeu et son lanceur avant de choisir ton téléchargement pour **Windows 64 bits**.
 
-Tu peux jouer en solo hors ligne. Pour désactiver la recherche, conserve un fichier **GitHub.txt** vide à côté du jeu. Pour la réactiver, remets le lien https://github.com/jeck911/Bor-al-Maze-TD dans ce fichier.
+| Ta situation | Fichier à lancer |
+| --- | --- |
+| Tu as utilisé l’installateur Windows pour la **0.1.2** | **[Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe)** ajoute le lanceur et actualise les raccourcis. Le jeu reste en 0.1.2 jusqu’à la première mise à jour en ligne. |
+| Première installation | Télécharge **[BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/BOREAL.exe)**. Garde le dossier proposé dans **Program Files** ou choisis un dossier vide. Sélectionne le raccourci Bureau si tu le souhaites et clique sur **Installer**. Le lanceur télécharge le jeu, vérifie les fichiers et installe BORÉAL. Clique ensuite sur **Jouer**. |
+| Installation hors ligne, version portable, autre version ou installation incomplète | **[Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/Installer-BOREAL.exe)** contient le jeu complet et le lanceur. Choisis un dossier réservé à BORÉAL ou conserve celui de l’installation précédente. |
+
+Windows peut demander une autorisation pour installer ou mettre à jour le jeu dans Program Files. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases). L’installation concerne ton compte Windows. Le raccourci sur le Bureau est facultatif.
+
+## Lancer le jeu et le mettre à jour
+
+Ouvre **BORÉAL** depuis le menu Démarrer ou lance **Lanceur-BOREAL.exe** dans le dossier du jeu. Le lanceur recherche une mise à jour et vérifie la signature du manifeste **Boreal.maj**. Si une nouvelle version est disponible, il télécharge et remplace uniquement les fichiers modifiés. Il démarre ensuite le jeu automatiquement.
+
+Si tu viens d’activer le lanceur sur la **0.1.2**, connecte ton PC à Internet et ouvre le raccourci **BORÉAL** pour terminer la mise à jour. Vérifie le numéro de version en bas du menu principal avant de rejoindre tes amis. Tous les joueurs et spectateurs doivent utiliser la même version.
+
+En bas du menu, clique sur **Rechercher une mise à jour** pour vérifier à nouveau. Si une version est disponible, **Mettre à jour et relancer** ouvre le lanceur puis ferme le jeu. Si le menu affiche **Voir la mise à jour**, le bouton ouvre la page GitHub. Télécharge l’installateur complet et ferme le jeu avant de l’exécuter.
+
+Tu peux jouer en solo hors ligne. La recherche des mises à jour sur GitHub est indépendante du partage des rapports de bêta.
 
 ## Découvrir les six cartes
 
@@ -44,12 +60,24 @@ Le soleil et la météo évoluent au cours de la partie. L’intensité des pré
 
 ## Jouer à plusieurs
 
-1. Ouvre **Salon multijoueur** et sélectionne 2 ou 4 joueurs avant de créer une partie. Les filtres de mode servent à consulter les offres.
+Le **Salon multijoueur** affiche séparément les personnes dans le salon et les **parties en cours**. L’onglet **Publiques** liste les parties ouvertes qui attendent des joueurs. Le compteur s’actualise avec la liste du salon.
+
+1. Choisis 2 ou 4 joueurs avant de créer une partie. Utilise **Coopération**, **Versus** ou **Toutes** pour filtrer les annonces. Le chargement de la carte commence dès que le groupe est complet.
 2. À quatre, J1 et J3 forment le binôme bleu, J2 et J4 le jaune. Chaque binôme partage son budget, son drone et son secteur. Le premier pilote de chaque binôme personnalise son drone. En coop, tout le monde protège la même base. En versus, les deux binômes s’affrontent.
-3. Chaque joueur valide sa préparation. Utilise **Entrée** pour ouvrir le chat de partie. Hors classement, l’hôte peut y copier son code à destination d’un spectateur.
-4. Pour observer, utilise **Rejoindre par code** et sélectionne **Spectateur**. Deux places d’observation sont prévues par partie amicale. Un spectateur ne construit pas, ne décide pas du lancement des vagues et ne reçoit aucun point.
-5. Une coupure côté invité déclenche une tentative de reprise pendant environ 70 secondes. Garde le jeu ouvert. L’hôte doit rester connecté. Quitter volontairement ou perdre l’hôte interrompt la partie.
-6. Dans le salon, **Classé · 1v1** recherche un adversaire de cote voisine et élargit progressivement la recherche. La saison change chaque trimestre. La cote commence à 1 000 et varie de 20 points par victoire ou défaite. En cas de match nul, ta cote ne change pas. Le Top 100 permanent est indépendant.
+3. Chaque joueur valide sa préparation. Utilise **Entrée** pour ouvrir le chat de partie. Hors classement, l’hôte peut y copier un code de spectateur une fois la partie commencée. Ce code est différent du code qui sert à rejoindre le groupe de joueurs.
+4. Pour observer, utilise **Rejoindre avec un code** et sélectionne **Spectateur · lecture seule**. Deux places d’observation sont prévues par partie amicale. Un spectateur ne construit pas, ne valide pas les vagues et ne reçoit aucun point. Après un premier départ en cours de partie, le code n’accepte plus de nouvel observateur.
+5. Dans le salon, **Classé · 1v1** choisit l’adversaire disponible le plus proche de ta cote. La saison change chaque trimestre. La cote commence à 1 000 points. Une victoire rapporte 20 points et une défaite en retire 20. Un nul ne change rien. Le Top 100 permanent compte tous les versus avec un barème distinct de +24 pour une victoire, +4 pour un nul et −12 pour une défaite.
+
+### Recherche, chat et déconnexions
+
+Une déconnexion ne déclenche plus de reconnexion automatique. Après le début de la partie, une place de joueur libérée ne peut pas être reprise par code.
+
+- **Groupe privé.** Les joueurs attendent dans Unity Lobby. Le jeu ouvre la liaison Relay quand le groupe est complet. Le chat de partie utilise le groupe privé, avec un retour automatique sur Relay en cas de panne du canal de discussion. Les commandes, les vagues et les résultats restent synchronisés en temps réel.
+- **Duel classé.** Le jeu recherche la cote de saison la plus proche, au-dessus ou en dessous. À écart égal, le joueur qui attend depuis le plus longtemps est prioritaire. Il n’y a pas de limite d’écart. Si peu de joueurs cherchent un duel, les niveaux peuvent donc être très différents.
+- **Départ de l’hôte.** La partie en cours s’arrête pour tout le monde, en coopération comme en versus. Un message annonce le retour au salon. Aucun vainqueur n’est désigné.
+- **Départ d’un invité en coopération.** Les autres continuent sans attendre sa validation. Ses tours, ses chantiers et sa part des ennemis présents ou à venir sont retirés. Ce retrait ne rapporte ni or ni élimination. Tes propres défenses restent en place.
+- **Départ d’un invité en versus.** Son équipe perd par forfait, en 1 contre 1 comme en 2 contre 2. Le départ d’un spectateur ne décide pas du résultat.
+- **Latence élevée.** Si tu rejoins une partie et que ta latence dépasse 500 ms pendant 5 secondes, un décompte apparaît. Si elle reste au-dessus de ce seuil pendant **15 secondes au total**, tu retournes au salon. Les règles de départ de ton mode s’appliquent. Le décompte s’annule si ta latence retombe à 500 ms ou moins.
 
 ## Bêta et données
 
