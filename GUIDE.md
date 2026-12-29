@@ -20,6 +20,8 @@ Dans Program Files, Windows peut demander une autorisation pour le jeu et une au
 
 ## Lancer le jeu et le mettre à jour
 
+Depuis la 0.1.9, une seule fenêtre de jeu peut rester ouverte par session Windows. Un nouveau démarrage de cette version, même depuis un autre dossier, laisse la première partie intacte. Ferme les anciennes versions avant de lancer la 0.1.9.
+
 [![Les boutons Mettre à jour et Jouer dans le lanceur de BORÉAL](images/accueil-lanceur.png)](images/accueil-lanceur.png)
 
 Ouvre **BORÉAL** depuis le menu Démarrer ou lance **Lanceur-BOREAL.exe** dans le dossier du jeu. Le lanceur vérifie automatiquement si une version est disponible. Le jeu et la mise à jour attendent ton choix.
