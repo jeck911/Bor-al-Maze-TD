@@ -12,7 +12,7 @@
   &nbsp; · &nbsp; <a href="https://github.com/jeck911/Bor-al-Maze-TD/issues/new/choose">Donner un avis</a>
 </p>
 
-<p align="center">Choisis ton dossier et ton raccourci. Le jeu se télécharge quand tu cliques sur <b>Installer</b>.<br><a href="#installation-et-mises-à-jour">Le jeu démarre tout seul ?</a></p>
+<p align="center">Choisis ton dossier et ton raccourci. Le jeu se télécharge quand tu cliques sur <b>Installer</b>.<br><a href="#installation-et-mises-à-jour">Tu as déjà BORÉAL ?</a></p>
 
 [![Un convoi entre dans un labyrinthe de tours et de barrières sous le feu des défenses](images/combat.png)](GALERIE.md)
 
@@ -41,6 +41,14 @@
 
 **Pour jouer entre amis**, ouvre **Salon multijoueur**, choisis le nombre de joueurs, crée une partie et envoie le code en privé. Les autres choisissent **Rejoindre avec un code**. La carte se charge quand le groupe est complet. Chaque joueur confirme sa préparation avant la première vague.
 
+### Dans la bêta 0.1.10
+
+**Un seul bouton pour jouer.** Le lanceur affiche **Mettre à jour** quand une version est disponible. Après installation, le bouton devient **Jouer**. En quittant le jeu, tu reviens au lanceur. Ses flèches permettent de parcourir les notes des quatre dernières versions.
+
+**Tu as encore les deux boutons ?** Ferme le jeu et le lanceur, puis ouvre le [nouveau BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/BOREAL.exe) une fois et clique sur **Mettre à jour le lanceur**. Tu gardes ton dossier et tes sauvegardes.
+
+[![Le nouveau lanceur de BORÉAL propose le téléchargement de la version 0.1.10](images/mise-a-jour.png)](images/mise-a-jour.png)
+
 ### Dans la bêta 0.1.9
 
 **Des vagues plus fluides.** Les tours cherchent leurs cibles dans les secteurs à portée. Sur notre scène de test à 376 tours, le profil Équilibré passe de **65,2 à 89,4 FPS** en 1080p hors écran. [Voir le protocole et les trois profils](GUIDE.md#mesures-de-performance).
@@ -51,11 +59,7 @@
 
 **Un adversaire quitte le duel ?** En versus enregistré, son équipe perd par forfait, même si c’est l’hôte. Si le jeu se ferme brutalement, le serveur vérifie au moins 60 secondes d’absence. Une alerte isolée pendant le chargement laisse désormais le temps aux autres joueurs d’arriver. Garde le jeu ouvert jusqu’au verdict. [Comprendre le classement](GUIDE.md#classement-du-versus).
 
-**Pour mettre le jeu à jour**, ouvre le lanceur, clique sur **Mettre à jour**, puis sur **Jouer**. La 0.1.9 partage les salons de la 0.1.8 et conserve les points déjà gagnés.
-
 **Des combats plus lisibles.** Les tirs suivent les canons et les ondes de choc épousent le terrain. La pluie et le vent modifient les impacts. Trois morceaux rejoignent la bande originale, avec une version calme pour la construction et une autre pour l’assaut.
-
-**Le lanceur attend ton choix.** Clique sur **Jouer** pour démarrer la version installée ou sur **Mettre à jour** pour télécharger les nouveautés. Le jeu reste fermé après la mise à jour, jusqu’à ton clic sur **Jouer**.
 
 **Un clic pour spécialiser plusieurs tours.** Encadre tes défenses, vérifie le groupe affiché, puis choisis son bonus. Utilise les flèches pour passer à un autre modèle ou à une autre branche. En coop, chacun garde la main sur ses tours et ses barrières, même sur un secteur partagé.
 
@@ -117,23 +121,23 @@ Pour comparer ton PC, appuie sur **F3** en partie. Dans **Réglages → Graphism
 
 | Ta situation | Marche à suivre |
 | --- | --- |
-| Le jeu se lance encore tout seul | Ferme BORÉAL et ouvre la nouvelle version de **BOREAL.exe**. Clique sur **Mettre à jour le lanceur**. Seul le lanceur est remplacé. Tu gardes ton dossier, tes sauvegardes et tes raccourcis. |
-| Le lanceur affiche déjà les deux boutons | Ouvre le raccourci **BORÉAL**. **Jouer** démarre la version installée. **Mettre à jour** télécharge les fichiers modifiés puis revient au lanceur. |
+| Deux boutons visibles ou démarrage automatique | Ferme le jeu et le lanceur. Télécharge le **nouveau BOREAL.exe** ci-dessus et choisis **Mettre à jour le lanceur**. Une mise à jour du jeu seul conserve l’ancien lanceur. |
+| Un seul bouton et les notes de version | Ouvre le raccourci BORÉAL et clique sur **Mettre à jour** si le bouton apparaît. Lorsqu’il devient **Jouer**, tu peux démarrer. |
 | Première installation | Ouvre **BOREAL.exe**, garde `C:\Program Files\BOREAL` ou choisis un dossier vide, puis clique sur **Installer**. Le raccourci Bureau est facultatif. Une fois le lanceur ouvert, choisis **Mettre à jour** pour récupérer la version actuelle, puis **Jouer**. |
 | Version Windows 0.1.2 | Lance [Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe) et ouvre le raccourci BORÉAL pour terminer cette première mise à jour. Ferme le jeu puis utilise le nouveau **BOREAL.exe** pour mettre le lanceur à niveau. |
 | Installation hors ligne | [Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe) contient le jeu de base 0.1.3. Exécute ensuite le nouveau **BOREAL.exe** pour remplacer l’ancien lanceur. |
 
-La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. Depuis la 0.1.7 ou la 0.1.8, le lanceur télécharge environ **487 ko** de fichiers de jeu pour passer à la **0.1.9**. Compte **94,1 Mo** depuis les versions 0.1.4 à 0.1.6 et **96,4 Mo** depuis la 0.1.3, hors manifeste.
+La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. Depuis les versions 0.1.7 à 0.1.9, le lanceur télécharge **487 280 octets** de fichiers de jeu pour passer à la **0.1.10** (488 ko affichés). Compte **94,1 Mo** depuis les versions 0.1.4 à 0.1.6 et **96,4 Mo** depuis la 0.1.3, hors manifeste.
 
 Dans Program Files, Windows peut demander une autorisation pour le jeu et une autre pour le lanceur. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases).
 
-[![Les boutons Mettre à jour et Jouer dans le lanceur de BORÉAL](images/accueil-lanceur.png)](images/accueil-lanceur.png)
+[![BORÉAL à jour avec le bouton Jouer et les notes de version](images/accueil-lanceur.png)](images/accueil-lanceur.png)
 
-Ouvre **BORÉAL** depuis le menu Démarrer ou lance **Lanceur-BOREAL.exe** dans le dossier du jeu. Le lanceur vérifie automatiquement si une version est disponible. Le jeu et la mise à jour attendent ton choix.
-
-- **Jouer** ouvre la version installée, même si une mise à jour est proposée. Le solo reste disponible sans connexion.
-- **Mettre à jour** vérifie le manifeste signé et télécharge uniquement les fichiers qui ont changé. À la fin, clique sur **Jouer** quand tu es prêt. Si le jeu est déjà à jour, ce bouton relance la vérification.
-- Pour jouer ensemble, utilise la même version que tes partenaires. En bas du menu du jeu, **Rechercher une mise à jour** permet une nouvelle vérification. Si une mise à jour est disponible, **Ouvrir le lanceur** ferme le jeu et te ramène aux deux boutons.
+- **Installer** apparaît au premier téléchargement. Choisis un dossier, puis lance l’installation.
+- **Mettre à jour** apparaît quand le lanceur détecte une nouvelle version. Il vérifie les fichiers téléchargés avant de les installer.
+- **Jouer** apparaît quand le jeu est prêt. Si la connexion est indisponible lors de la recherche, tu peux lancer ta version locale vérifiée ou réessayer.
+- **Quitter** ferme le jeu et rouvre le lanceur. Pour terminer, ferme aussi sa fenêtre. En cas d’arrêt forcé ou de plantage, il faut rouvrir le raccourci.
+- **Notes de version** résume les changements. Les flèches affichent les notes précédentes ou suivantes sans modifier la version installée. [Voir un exemple](images/notes-lanceur.png).
 
 La recherche des mises à jour est indépendante du partage des rapports de bêta.
 

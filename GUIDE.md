@@ -1,6 +1,6 @@
 # BORÉAL · Expédition
 
-## Installer la bêta 0.1.9 sur Windows 64 bits
+## Installer la bêta 0.1.10 sur Windows 64 bits
 
 [![Première installation de BORÉAL](images/installation.png)](images/installation.png)
 
@@ -8,13 +8,13 @@
 
 | Ta situation | Marche à suivre |
 | --- | --- |
-| Le jeu se lance encore tout seul | Ferme BORÉAL et ouvre la nouvelle version de **BOREAL.exe**. Clique sur **Mettre à jour le lanceur**. Seul le lanceur est remplacé. Tu gardes ton dossier, tes sauvegardes et tes raccourcis. |
-| Le lanceur affiche déjà les deux boutons | Ouvre le raccourci **BORÉAL**. **Jouer** démarre la version installée. **Mettre à jour** télécharge les fichiers modifiés puis revient au lanceur. |
+| Deux boutons visibles ou démarrage automatique | Ferme le jeu et le lanceur. Télécharge le **nouveau BOREAL.exe** ci-dessus et choisis **Mettre à jour le lanceur**. Une mise à jour du jeu seul conserve l’ancien lanceur. |
+| Un seul bouton et les notes de version | Ouvre le raccourci BORÉAL et clique sur **Mettre à jour** si le bouton apparaît. Lorsqu’il devient **Jouer**, tu peux démarrer. |
 | Première installation | Ouvre **BOREAL.exe**, garde `C:\Program Files\BOREAL` ou choisis un dossier vide, puis clique sur **Installer**. Le raccourci Bureau est facultatif. Une fois le lanceur ouvert, choisis **Mettre à jour** pour récupérer la version actuelle, puis **Jouer**. |
 | Version Windows 0.1.2 | Lance [Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe) et ouvre le raccourci BORÉAL pour terminer cette première mise à jour. Ferme le jeu puis utilise le nouveau **BOREAL.exe** pour mettre le lanceur à niveau. |
 | Installation hors ligne | [Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe) contient le jeu de base 0.1.3. Exécute ensuite le nouveau **BOREAL.exe** pour remplacer l’ancien lanceur. |
 
-La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. Depuis la 0.1.7 ou la 0.1.8, le lanceur télécharge environ **487 ko** de fichiers de jeu pour passer à la **0.1.9**. Compte **94,1 Mo** depuis les versions 0.1.4 à 0.1.6 et **96,4 Mo** depuis la 0.1.3, hors manifeste.
+La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. Depuis les versions 0.1.7 à 0.1.9, le lanceur télécharge **487 280 octets** de fichiers de jeu pour passer à la **0.1.10** (488 ko affichés). Compte **94,1 Mo** depuis les versions 0.1.4 à 0.1.6 et **96,4 Mo** depuis la 0.1.3, hors manifeste.
 
 Dans Program Files, Windows peut demander une autorisation pour le jeu et une autre pour le lanceur. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases).
 
@@ -22,13 +22,13 @@ Dans Program Files, Windows peut demander une autorisation pour le jeu et une au
 
 Depuis la 0.1.9, une seule fenêtre de jeu peut rester ouverte par session Windows. Un nouveau démarrage de cette version, même depuis un autre dossier, laisse la première partie intacte. Ferme les anciennes versions avant de lancer la 0.1.9.
 
-[![Les boutons Mettre à jour et Jouer dans le lanceur de BORÉAL](images/accueil-lanceur.png)](images/accueil-lanceur.png)
+[![BORÉAL à jour avec le bouton Jouer et les notes de version](images/accueil-lanceur.png)](images/accueil-lanceur.png)
 
-Ouvre **BORÉAL** depuis le menu Démarrer ou lance **Lanceur-BOREAL.exe** dans le dossier du jeu. Le lanceur vérifie automatiquement si une version est disponible. Le jeu et la mise à jour attendent ton choix.
-
-- **Jouer** ouvre la version installée, même si une mise à jour est proposée. Le solo reste disponible sans connexion.
-- **Mettre à jour** vérifie le manifeste signé et télécharge uniquement les fichiers qui ont changé. À la fin, clique sur **Jouer** quand tu es prêt. Si le jeu est déjà à jour, ce bouton relance la vérification.
-- Pour jouer ensemble, utilise la même version que tes partenaires. En bas du menu du jeu, **Rechercher une mise à jour** permet une nouvelle vérification. Si une mise à jour est disponible, **Ouvrir le lanceur** ferme le jeu et te ramène aux deux boutons.
+- **Installer** apparaît au premier téléchargement. Choisis un dossier, puis lance l’installation.
+- **Mettre à jour** apparaît quand le lanceur détecte une nouvelle version. Il vérifie les fichiers téléchargés avant de les installer.
+- **Jouer** apparaît quand le jeu est prêt. Si la connexion est indisponible lors de la recherche, tu peux lancer ta version locale vérifiée ou réessayer.
+- **Quitter** ferme le jeu et rouvre le lanceur. Pour terminer, ferme aussi sa fenêtre. En cas d’arrêt forcé ou de plantage, il faut rouvrir le raccourci.
+- **Notes de version** résume les changements. Les flèches affichent les notes précédentes ou suivantes sans modifier la version installée. [Voir un exemple](images/notes-lanceur.png).
 
 La recherche des mises à jour est indépendante du partage des rapports de bêta.
 
@@ -154,7 +154,7 @@ Si un ami utilise une autre version, invite-le à télécharger la même bêta a
 
 ## Classement du versus
 
-La 0.1.9 et la 0.1.8 utilisent les mêmes salons. Pour les tests à plusieurs, installez tous la 0.1.9. Les salons de la 0.1.7 et des versions antérieures restent séparés. Ton profil, ton expérience et ton historique restent disponibles. Les points et la cote acquis en 0.1.7 sont conservés. Un nouveau joueur débute à 1 000 points.
+Les versions 0.1.8 à 0.1.10 utilisent les mêmes salons. Pour les tests à plusieurs, installez tous la 0.1.10. Les salons de la 0.1.7 et des versions antérieures restent séparés. Ton profil, ton expérience et ton historique restent disponibles. Les points et la cote acquis en 0.1.7 sont conservés. Un nouveau joueur débute à 1 000 points.
 
 | Résultat validé | Top 100 permanent | Cote de saison du duel classé |
 | --- | ---: | ---: |
