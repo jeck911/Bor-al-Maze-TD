@@ -8,8 +8,8 @@
 
 | Ta situation | Marche à suivre |
 | --- | --- |
-| Deux boutons visibles ou démarrage automatique | Ferme le jeu et le lanceur. Télécharge le **nouveau BOREAL.exe** ci-dessus et choisis **Mettre à jour le lanceur**. Une mise à jour du jeu seul conserve l’ancien lanceur. |
-| Un seul bouton et les notes de version | Ouvre le raccourci BORÉAL et clique sur **Mettre à jour** si le bouton apparaît. Lorsqu’il devient **Jouer**, tu peux démarrer. |
+| Numéro du lanceur absent ou démarrage automatique | Ferme le jeu et le lanceur. Télécharge le **nouveau BOREAL.exe** ci-dessus et choisis **Mettre à jour le lanceur**. Une mise à jour du jeu seul conserve l’ancien lanceur. |
+| Lanceur 0.1.10.2 | Ouvre le raccourci BORÉAL et clique sur **Mettre à jour** si le bouton apparaît. Lorsqu’il devient **Jouer**, tu peux démarrer. |
 | Première installation | Ouvre **BOREAL.exe**, garde `C:\Program Files\BOREAL` ou choisis un dossier vide, puis clique sur **Installer**. Le raccourci Bureau est facultatif. Une fois le lanceur ouvert, choisis **Mettre à jour** pour récupérer la version actuelle, puis **Jouer**. |
 | Version Windows 0.1.2 | Lance [Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe) et ouvre le raccourci BORÉAL pour terminer cette première mise à jour. Ferme le jeu puis utilise le nouveau **BOREAL.exe** pour mettre le lanceur à niveau. |
 | Installation hors ligne | [Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe) contient le jeu de base 0.1.3. Exécute ensuite le nouveau **BOREAL.exe** pour remplacer l’ancien lanceur. |
@@ -22,7 +22,9 @@ Dans Program Files, Windows peut demander une autorisation pour le jeu et une au
 
 Depuis la 0.1.9, une seule fenêtre de jeu peut rester ouverte par session Windows. Un nouveau démarrage de cette version, même depuis un autre dossier, laisse la première partie intacte. Ferme les anciennes versions avant de lancer la 0.1.9.
 
-[![BORÉAL à jour avec le bouton Jouer et les notes de version](images/accueil-lanceur.png)](images/accueil-lanceur.png)
+**Quelle version utilises-tu ?** Au-dessus des notes, **Jeu installé** indique la version de BORÉAL à gauche. **Lanceur** indique la sienne à droite. Si tu signales un problème, précise les deux numéros.
+
+[![BORÉAL 0.1.10 à gauche et lanceur 0.1.10.2 à droite](images/accueil-lanceur.png)](images/accueil-lanceur.png)
 
 - **Installer** apparaît au premier téléchargement. Choisis un dossier, puis lance l’installation.
 - **Mettre à jour** apparaît quand le lanceur détecte une nouvelle version. Il vérifie les fichiers téléchargés avant de les installer.

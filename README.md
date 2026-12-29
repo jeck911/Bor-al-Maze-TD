@@ -45,7 +45,7 @@
 
 **Un seul bouton pour jouer.** Le lanceur affiche **Mettre à jour** quand une version est disponible. Après installation, le bouton devient **Jouer**. En quittant le jeu, tu reviens au lanceur. Ses flèches permettent de parcourir les notes des quatre dernières versions.
 
-**Tu as encore les deux boutons ?** Ferme le jeu et le lanceur, puis ouvre le [nouveau BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/BOREAL.exe) une fois et clique sur **Mettre à jour le lanceur**. Tu gardes ton dossier et tes sauvegardes.
+**Le numéro du lanceur manque ?** Ferme le jeu et le lanceur, puis ouvre le [nouveau BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/BOREAL.exe) et clique sur **Mettre à jour le lanceur**. L’assistant affiche la version installée et la version proposée avant ta confirmation. Tu gardes ton dossier et tes sauvegardes.
 
 [![Le nouveau lanceur de BORÉAL propose le téléchargement de la version 0.1.10](images/mise-a-jour.png)](images/mise-a-jour.png)
 
@@ -121,8 +121,8 @@ Pour comparer ton PC, appuie sur **F3** en partie. Dans **Réglages → Graphism
 
 | Ta situation | Marche à suivre |
 | --- | --- |
-| Deux boutons visibles ou démarrage automatique | Ferme le jeu et le lanceur. Télécharge le **nouveau BOREAL.exe** ci-dessus et choisis **Mettre à jour le lanceur**. Une mise à jour du jeu seul conserve l’ancien lanceur. |
-| Un seul bouton et les notes de version | Ouvre le raccourci BORÉAL et clique sur **Mettre à jour** si le bouton apparaît. Lorsqu’il devient **Jouer**, tu peux démarrer. |
+| Numéro du lanceur absent ou démarrage automatique | Ferme le jeu et le lanceur. Télécharge le **nouveau BOREAL.exe** ci-dessus et choisis **Mettre à jour le lanceur**. Une mise à jour du jeu seul conserve l’ancien lanceur. |
+| Lanceur 0.1.10.2 | Ouvre le raccourci BORÉAL et clique sur **Mettre à jour** si le bouton apparaît. Lorsqu’il devient **Jouer**, tu peux démarrer. |
 | Première installation | Ouvre **BOREAL.exe**, garde `C:\Program Files\BOREAL` ou choisis un dossier vide, puis clique sur **Installer**. Le raccourci Bureau est facultatif. Une fois le lanceur ouvert, choisis **Mettre à jour** pour récupérer la version actuelle, puis **Jouer**. |
 | Version Windows 0.1.2 | Lance [Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe) et ouvre le raccourci BORÉAL pour terminer cette première mise à jour. Ferme le jeu puis utilise le nouveau **BOREAL.exe** pour mettre le lanceur à niveau. |
 | Installation hors ligne | [Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe) contient le jeu de base 0.1.3. Exécute ensuite le nouveau **BOREAL.exe** pour remplacer l’ancien lanceur. |
@@ -131,7 +131,9 @@ La première installation télécharge environ **1,84 Go** pour la base 0.1.3. P
 
 Dans Program Files, Windows peut demander une autorisation pour le jeu et une autre pour le lanceur. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases).
 
-[![BORÉAL à jour avec le bouton Jouer et les notes de version](images/accueil-lanceur.png)](images/accueil-lanceur.png)
+**Quelle version utilises-tu ?** Au-dessus des notes, **Jeu installé** indique la version de BORÉAL à gauche. **Lanceur** indique la sienne à droite. Si tu signales un problème, précise les deux numéros.
+
+[![BORÉAL 0.1.10 à gauche et lanceur 0.1.10.2 à droite](images/accueil-lanceur.png)](images/accueil-lanceur.png)
 
 - **Installer** apparaît au premier téléchargement. Choisis un dossier, puis lance l’installation.
 - **Mettre à jour** apparaît quand le lanceur détecte une nouvelle version. Il vérifie les fichiers téléchargés avant de les installer.
