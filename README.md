@@ -41,11 +41,17 @@
 
 **Pour jouer entre amis**, ouvre **Salon multijoueur**, choisis le nombre de joueurs, crée une partie et envoie le code en privé. Les autres choisissent **Rejoindre avec un code**. La carte se charge quand le groupe est complet. Chaque joueur confirme sa préparation avant la première vague.
 
-### Dans la bêta 0.1.8
+### Dans la bêta 0.1.9
 
-**Un adversaire quitte le duel ?** En versus, son équipe perd par forfait, même si c’est l’hôte. Si le jeu se ferme brutalement, le serveur vérifie 60 secondes d’absence. Garde le jeu ouvert jusqu’au verdict. Les points de la 0.1.7 sont conservés. [Comprendre les règles du classement](GUIDE.md#classement-du-versus)
+**Des vagues plus fluides.** Les tours cherchent leurs cibles dans les secteurs à portée. Sur notre scène de test à 376 tours, le profil Équilibré passe de **65,2 à 89,4 FPS** en 1080p hors écran. [Voir le protocole et les trois profils](GUIDE.md#mesures-de-performance).
 
-**Pour jouer ensemble, passez tous en 0.1.8.** Les salons de l’ancienne version restent séparés. Ouvre le lanceur, clique sur **Mettre à jour**, puis sur **Jouer**.
+**Suis ta progression.** Dans **Profil et arsenal → Statistiques**, choisis un mode et clique sur une barre pour retrouver le bilan d’une partie. Chaque barre tient compte des cinq dernières parties du mode choisi.
+
+**Observe les boss.** Le Roi et le Deuil portent désormais leurs modules d’armure sur le torse. Quand une pièce cède, tu peux suivre sa chute et repérer le changement de phase.
+
+**Un adversaire quitte le duel ?** En versus enregistré, son équipe perd par forfait, même si c’est l’hôte. Si le jeu se ferme brutalement, le serveur vérifie au moins 60 secondes d’absence. Une alerte isolée pendant le chargement laisse désormais le temps aux autres joueurs d’arriver. Garde le jeu ouvert jusqu’au verdict. [Comprendre le classement](GUIDE.md#classement-du-versus).
+
+**Pour mettre le jeu à jour**, ouvre le lanceur, clique sur **Mettre à jour**, puis sur **Jouer**. La 0.1.9 partage les salons de la 0.1.8 et conserve les points déjà gagnés.
 
 **Des combats plus lisibles.** Les tirs suivent les canons et les ondes de choc épousent le terrain. La pluie et le vent modifient les impacts. Trois morceaux rejoignent la bande originale, avec une version calme pour la construction et une autre pour l’assaut.
 
@@ -61,7 +67,7 @@ Les convois maritimes de Néréide longent désormais les terminaux de fret. Sur
 
 **Alt + Tab laisse la partie avancer**, en solo et en multijoueur. Pour interrompre une partie solo, ouvre le menu **Partie**. Tous les joueurs et spectateurs doivent avoir la même version.
 
-### En ligne dans la bêta 0.1.8
+### Jouer en ligne
 
 Le **Salon multijoueur** affiche séparément les personnes dans le salon et les **parties en cours**. L’onglet **Publiques** liste les parties ouvertes qui attendent des joueurs. Une déconnexion ne déclenche plus de reconnexion automatique. Après le début de la partie, une place de joueur libérée ne peut pas être reprise par code.
 
@@ -97,7 +103,7 @@ Ces deux configurations sont des **objectifs de bêta à confirmer**. Les mesure
 | Système conseillé | Windows 11 64 bits | Windows 11 64 bits |
 | Stockage libre à l’installation | 5,2 Go sur le même disque | 6 Go sur SSD |
 
-**Bêta 0.1.7 en forte charge** · Sur Minuit sur Vesta, avec 376 tours et plus de 520 unités, la moyenne atteint **72,4 FPS** en Performance, **60,0** en Équilibré et **56,7** en Élevé. Ces mesures en 1080p hors écran, sans interface complète ni V-Sync, ont été réalisées sur un Core i7-14700KF avec une RTX 4070 Ti SUPER et 32 Go de RAM. Pour garder une marge au-dessus de 60 FPS dans cette scène, choisis **Performance**. [Consulter le protocole et les résultats](GUIDE.md#mesures-de-performance).
+**Bêta 0.1.9 en forte charge** · Sur Minuit sur Vesta, avec 376 tours et plus de 520 unités, la moyenne atteint **110,8 FPS** en Performance, **89,4** en Équilibré et **80,4** en Élevé. Mesures en 1080p hors écran, sans interface complète ni V-Sync, sur un Core i7-14700KF avec une RTX 4070 Ti SUPER et 32 Go de RAM. Les objectifs ci-dessus restent à vérifier sur les configurations indiquées. [Consulter les résultats](GUIDE.md#mesures-de-performance).
 
 **Mesure sur Minuit sur Vesta, avec interface** · 239 / 224 / 212 FPS en moyenne sur les profils Performance, Équilibré et Élevé, dans cet ordre. Test court de la 0.1.3 en 1080p sur Core i7-14700KF, RTX 4070 Ti SUPER et 32 Go de RAM, avec 154 tours, une centaine d’ennemis et la météo active. V-Sync désactivée et cadence illimitée. [Voir les mesures sur six cartes](GUIDE.md#mesures-de-performance).
 
@@ -117,7 +123,7 @@ Pour comparer ton PC, appuie sur **F3** en partie. Dans **Réglages → Graphism
 | Version Windows 0.1.2 | Lance [Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe) et ouvre le raccourci BORÉAL pour terminer cette première mise à jour. Ferme le jeu puis utilise le nouveau **BOREAL.exe** pour mettre le lanceur à niveau. |
 | Installation hors ligne | [Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe) contient le jeu de base 0.1.3. Exécute ensuite le nouveau **BOREAL.exe** pour remplacer l’ancien lanceur. |
 
-La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. La mise à jour du jeu vers la **0.1.8** représente environ **478 ko** depuis la 0.1.7, **94,1 Mo** depuis les versions 0.1.4 à 0.1.6 ou **96,4 Mo** depuis la 0.1.3.
+La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. Depuis la 0.1.7 ou la 0.1.8, le lanceur télécharge environ **487 ko** de fichiers de jeu pour passer à la **0.1.9**. Compte **94,1 Mo** depuis les versions 0.1.4 à 0.1.6 et **96,4 Mo** depuis la 0.1.3, hors manifeste.
 
 Dans Program Files, Windows peut demander une autorisation pour le jeu et une autre pour le lanceur. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases).
 

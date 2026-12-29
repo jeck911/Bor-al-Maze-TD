@@ -1,6 +1,6 @@
 # BORÉAL · Expédition
 
-## Installer la bêta 0.1.8 sur Windows 64 bits
+## Installer la bêta 0.1.9 sur Windows 64 bits
 
 [![Première installation de BORÉAL](images/installation.png)](images/installation.png)
 
@@ -14,7 +14,7 @@
 | Version Windows 0.1.2 | Lance [Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe) et ouvre le raccourci BORÉAL pour terminer cette première mise à jour. Ferme le jeu puis utilise le nouveau **BOREAL.exe** pour mettre le lanceur à niveau. |
 | Installation hors ligne | [Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe) contient le jeu de base 0.1.3. Exécute ensuite le nouveau **BOREAL.exe** pour remplacer l’ancien lanceur. |
 
-La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. La mise à jour du jeu vers la **0.1.8** représente environ **478 ko** depuis la 0.1.7, **94,1 Mo** depuis les versions 0.1.4 à 0.1.6 ou **96,4 Mo** depuis la 0.1.3.
+La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. Depuis la 0.1.7 ou la 0.1.8, le lanceur télécharge environ **487 ko** de fichiers de jeu pour passer à la **0.1.9**. Compte **94,1 Mo** depuis les versions 0.1.4 à 0.1.6 et **96,4 Mo** depuis la 0.1.3, hors manifeste.
 
 Dans Program Files, Windows peut demander une autorisation pour le jeu et une autre pour le lanceur. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases).
 
@@ -33,6 +33,18 @@ La recherche des mises à jour est indépendante du partage des rapports de bêt
 ## Mesures de performance
 
 [Configurations PC visées pour la bêta](README.md#configuration-pc)
+
+### Comparaison des bêtas 0.1.8 et 0.1.9
+
+Sur **Minuit sur Vesta**, le test suit le même scénario sur les deux versions. Il commence avec 376 tours et 522 unités, puis compte entre 524 et 532 unités en jeu pendant la mesure. Chaque profil tourne sur 720 images après 90 images de chauffe, en 1 920 × 1 080 sous Direct3D 12, sans V-Sync ni son. La caméra rend la scène hors écran sans l’interface complète. La simulation avance à pas fixe et les FPS sont mesurés en temps réel.
+
+| Profil | FPS 0.1.8 | FPS 0.1.9 | Temps par image au 99ᵉ centile en 0.1.9 | FPS 0.1.9 avec 4 processeurs logiques | 99ᵉ centile avec cette limite |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Performance | 75,0 | 110,8 | 10,33 ms | 96,4 | 12,03 ms |
+| Équilibré | 65,2 | 89,4 | 13,23 ms | 83,4 | 14,45 ms |
+| Élevé | 59,7 | 80,4 | 14,31 ms | 76,8 | 17,19 ms |
+
+Le PC de test utilise un Core i7-14700KF, une RTX 4070 Ti SUPER et 32 Go de RAM. Les deux dernières colonnes limitent uniquement le processus du jeu à quatre processeurs logiques et deux threads de travail Unity sur cette même machine. Les essais sur une carte graphique plus modeste restent à effectuer. Les résultats varient selon la carte, l’angle de vue, l’interface et les autres applications.
 
 ### Bêta 0.1.7 en forte charge
 
@@ -106,6 +118,8 @@ La minicarte montre les obstacles, les tours et le trajet initial ou modifié de
 
 **Profil et arsenal → Progression** regroupe l’expérience, les six succès, le défi quotidien et le défi hebdomadaire. Le jour change à minuit UTC. La semaine commence le lundi à minuit UTC. Termine 45 vagues sur la semaine pour obtenir 420 XP. Les succès débloquent aussi des livrées solo.
 
+**Profil et arsenal → Statistiques** affiche le taux de victoire, la meilleure série, les éliminations et la durée moyenne sur tes 60 derniers bilans. Choisis Tous, Solo, Coop, Versus amical ou Classé. Chaque barre indique le taux de victoire sur les cinq dernières parties du filtre, ou moins au début. Clique sur une barre puis sur **Ouvrir le bilan** pour voir la partie correspondante. Ces chiffres personnels sont indépendants du Top 100.
+
 **Profil et arsenal → Historique** affiche les 60 derniers bilans sur ce PC. Ouvre une ligne pour les statistiques et le replay des 12 parties les plus récentes. La lecture tactique 2D montre les positions enregistrées, les constructions, les cibles, les PV et l’or. Utilise la barre de temps, la pause et les vitesses ×1, ×2, ×4 ou ×8. Les échantillons s’espacent pour les très longues parties. La conversation et les identifiants de service ne sont pas enregistrés. Le tutoriel, le mode spectateur et les abandons ne donnent pas de progression.
 
 ## Jouer à plusieurs
@@ -138,7 +152,7 @@ Si un ami utilise une autre version, invite-le à télécharger la même bêta a
 
 ## Classement du versus
 
-Pour trouver tes amis ou chercher un duel, utilisez tous la version 0.1.8. Les salons des versions précédentes restent séparés. Ton profil, ton expérience et ton historique restent disponibles. Les points et la cote acquis en 0.1.7 sont conservés. Un nouveau joueur débute à 1 000 points.
+La 0.1.9 et la 0.1.8 utilisent les mêmes salons. Pour les tests à plusieurs, installez tous la 0.1.9. Les salons de la 0.1.7 et des versions antérieures restent séparés. Ton profil, ton expérience et ton historique restent disponibles. Les points et la cote acquis en 0.1.7 sont conservés. Un nouveau joueur débute à 1 000 points.
 
 | Résultat validé | Top 100 permanent | Cote de saison du duel classé |
 | --- | ---: | ---: |
@@ -150,6 +164,7 @@ Seul le duel classé modifie la cote de saison. Elle repart à 1 000 au début d
 
 Le serveur vérifie les participants et compare les bilans. Le camp ayant le plus de PV gagne. En cas d’égalité de PV, le camp qui a subi le moins de brèches l’emporte. Si les deux mesures sont égales, la partie est nulle.
 
+- **Pendant le chargement**, chaque participant dispose de trois minutes pour confirmer sa présence. Une alerte isolée peut être levée si tous les joueurs sont encore joignables, que le combat continue et qu’aucun bilan final n’a été déposé.
 - **Validation en attente** indique que le serveur attend encore un ou plusieurs résultats. Laisse le jeu ouvert quelques secondes, puis actualise le Top 100.
 - **Résultats divergents** indique que les joueurs ont envoyé des bilans différents. La partie ne rapporte aucun point.
 - **Victoire ou défaite par forfait** applique le barème habituel. Le serveur doit avoir enregistré tous les participants au début du match. Quitter par le menu vaut abandon dès réception par le serveur, même pour l’hôte.
