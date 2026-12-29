@@ -41,11 +41,11 @@
 
 **Pour jouer entre amis**, ouvre **Salon multijoueur**, choisis le nombre de joueurs, crée une partie et envoie le code en privé. Les autres choisissent **Rejoindre avec un code**. La carte se charge quand le groupe est complet. Chaque joueur confirme sa préparation avant la première vague.
 
-### Dans la bêta 0.1.7
+### Dans la bêta 0.1.8
 
-**Un nouveau classement pour le versus.** Après chaque partie, le serveur compare les bilans des joueurs et calcule les points. Le Top 100 et la cote de saison démarrent à 1 000 points pour tous. Les anciens résultats restent dans ton historique. [Comprendre les règles du classement](GUIDE.md#classement-du-versus)
+**Un adversaire quitte le duel ?** En versus, son équipe perd par forfait, même si c’est l’hôte. Si le jeu se ferme brutalement, le serveur vérifie 60 secondes d’absence. Garde le jeu ouvert jusqu’au verdict. Les points de la 0.1.7 sont conservés. [Comprendre les règles du classement](GUIDE.md#classement-du-versus)
 
-**Pour jouer ensemble, passez tous en 0.1.7.** Les salons de l’ancienne version restent séparés. Ouvre le lanceur, clique sur **Mettre à jour**, puis sur **Jouer**.
+**Pour jouer ensemble, passez tous en 0.1.8.** Les salons de l’ancienne version restent séparés. Ouvre le lanceur, clique sur **Mettre à jour**, puis sur **Jouer**.
 
 **Des combats plus lisibles.** Les tirs suivent les canons et les ondes de choc épousent le terrain. La pluie et le vent modifient les impacts. Trois morceaux rejoignent la bande originale, avec une version calme pour la construction et une autre pour l’assaut.
 
@@ -61,15 +61,15 @@ Les convois maritimes de Néréide longent désormais les terminaux de fret. Sur
 
 **Alt + Tab laisse la partie avancer**, en solo et en multijoueur. Pour interrompre une partie solo, ouvre le menu **Partie**. Tous les joueurs et spectateurs doivent avoir la même version.
 
-### En ligne dans la bêta 0.1.7
+### En ligne dans la bêta 0.1.8
 
 Le **Salon multijoueur** affiche séparément les personnes dans le salon et les **parties en cours**. L’onglet **Publiques** liste les parties ouvertes qui attendent des joueurs. Une déconnexion ne déclenche plus de reconnexion automatique. Après le début de la partie, une place de joueur libérée ne peut pas être reprise par code.
 
 - **Groupe privé.** Les joueurs attendent dans Unity Lobby. Le jeu ouvre la liaison Relay quand le groupe est complet. Le chat de partie utilise le groupe privé, avec un retour automatique sur Relay en cas de panne du canal de discussion. Les commandes, les vagues et les résultats restent synchronisés en temps réel.
 - **Duel classé.** Le jeu recherche la cote de saison la plus proche, au-dessus ou en dessous. À écart égal, le joueur qui attend depuis le plus longtemps est prioritaire. Il n’y a pas de limite d’écart. Si peu de joueurs cherchent un duel, les niveaux peuvent donc être très différents.
-- **Départ de l’hôte.** La partie en cours s’arrête pour tout le monde, en coopération comme en versus. Un message annonce le retour au salon. Aucun vainqueur n’est désigné.
+- **Départ de l’hôte.** La partie s’arrête et les autres joueurs retournent au salon. En coopération, la partie est interrompue. En versus, l’équipe de l’hôte peut perdre par forfait.
 - **Départ d’un invité en coopération.** Les autres continuent sans attendre sa validation. Ses tours, ses chantiers et sa part des ennemis présents ou à venir sont retirés. Ce retrait ne rapporte ni or ni élimination. Tes propres défenses restent en place.
-- **Départ d’un invité en versus.** Son équipe perd par forfait, en 1 contre 1 comme en 2 contre 2. Le départ d’un spectateur ne décide pas du résultat.
+- **Forfait en versus.** Quitter un match enregistré fait perdre son équipe, en 1 contre 1 comme en 2 contre 2. Après une coupure, garde le jeu ouvert jusqu’au verdict du serveur. Le départ d’un spectateur ne décide jamais du résultat.
 - **Latence élevée.** Si tu rejoins une partie et que ta latence dépasse 500 ms pendant 5 secondes, un décompte apparaît. Si elle reste au-dessus de ce seuil pendant **15 secondes au total**, tu retournes au salon. Les règles de départ de ton mode s’appliquent. Le décompte s’annule si ta latence retombe à 500 ms ou moins.
 
 [Consulter les règles du multijoueur](GUIDE.md#jouer-à-plusieurs)
@@ -117,7 +117,7 @@ Pour comparer ton PC, appuie sur **F3** en partie. Dans **Réglages → Graphism
 | Version Windows 0.1.2 | Lance [Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe) et ouvre le raccourci BORÉAL pour terminer cette première mise à jour. Ferme le jeu puis utilise le nouveau **BOREAL.exe** pour mettre le lanceur à niveau. |
 | Installation hors ligne | [Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe) contient le jeu de base 0.1.3. Exécute ensuite le nouveau **BOREAL.exe** pour remplacer l’ancien lanceur. |
 
-La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. La mise à jour du jeu vers la **0.1.7** représente environ **96,4 Mo** depuis la 0.1.3 ou **94,1 Mo** depuis les versions 0.1.4 à 0.1.6.
+La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. La mise à jour du jeu vers la **0.1.8** représente environ **478 ko** depuis la 0.1.7, **94,1 Mo** depuis les versions 0.1.4 à 0.1.6 ou **96,4 Mo** depuis la 0.1.3.
 
 Dans Program Files, Windows peut demander une autorisation pour le jeu et une autre pour le lanceur. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases).
 

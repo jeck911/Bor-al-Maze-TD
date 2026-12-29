@@ -1,6 +1,6 @@
 # BORÉAL · Expédition
 
-## Installer la bêta 0.1.7 sur Windows 64 bits
+## Installer la bêta 0.1.8 sur Windows 64 bits
 
 [![Première installation de BORÉAL](images/installation.png)](images/installation.png)
 
@@ -14,7 +14,7 @@
 | Version Windows 0.1.2 | Lance [Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe) et ouvre le raccourci BORÉAL pour terminer cette première mise à jour. Ferme le jeu puis utilise le nouveau **BOREAL.exe** pour mettre le lanceur à niveau. |
 | Installation hors ligne | [Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe) contient le jeu de base 0.1.3. Exécute ensuite le nouveau **BOREAL.exe** pour remplacer l’ancien lanceur. |
 
-La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. La mise à jour du jeu vers la **0.1.7** représente environ **96,4 Mo** depuis la 0.1.3 ou **94,1 Mo** depuis les versions 0.1.4 à 0.1.6.
+La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. La mise à jour du jeu vers la **0.1.8** représente environ **478 ko** depuis la 0.1.7, **94,1 Mo** depuis les versions 0.1.4 à 0.1.6 ou **96,4 Mo** depuis la 0.1.3.
 
 Dans Program Files, Windows peut demander une autorisation pour le jeu et une autre pour le lanceur. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases).
 
@@ -124,9 +124,9 @@ Une déconnexion ne déclenche plus de reconnexion automatique. Après le début
 
 - **Groupe privé.** Les joueurs attendent dans Unity Lobby. Le jeu ouvre la liaison Relay quand le groupe est complet. Le chat de partie utilise le groupe privé, avec un retour automatique sur Relay en cas de panne du canal de discussion. Les commandes, les vagues et les résultats restent synchronisés en temps réel.
 - **Duel classé.** Le jeu recherche la cote de saison la plus proche, au-dessus ou en dessous. À écart égal, le joueur qui attend depuis le plus longtemps est prioritaire. Il n’y a pas de limite d’écart. Si peu de joueurs cherchent un duel, les niveaux peuvent donc être très différents.
-- **Départ de l’hôte.** La partie en cours s’arrête pour tout le monde, en coopération comme en versus. Un message annonce le retour au salon. Aucun vainqueur n’est désigné.
+- **Départ de l’hôte.** La partie s’arrête et les autres joueurs retournent au salon. En coopération, la partie est interrompue. En versus, l’équipe de l’hôte peut perdre par forfait.
 - **Départ d’un invité en coopération.** Les autres continuent sans attendre sa validation. Ses tours, ses chantiers et sa part des ennemis présents ou à venir sont retirés. Ce retrait ne rapporte ni or ni élimination. Tes propres défenses restent en place.
-- **Départ d’un invité en versus.** Son équipe perd par forfait, en 1 contre 1 comme en 2 contre 2. Le départ d’un spectateur ne décide pas du résultat.
+- **Forfait en versus.** Quitter un match enregistré fait perdre son équipe, en 1 contre 1 comme en 2 contre 2. Après une coupure, garde le jeu ouvert jusqu’au verdict du serveur. Le départ d’un spectateur ne décide jamais du résultat.
 - **Latence élevée.** Si tu rejoins une partie et que ta latence dépasse 500 ms pendant 5 secondes, un décompte apparaît. Si elle reste au-dessus de ce seuil pendant **15 secondes au total**, tu retournes au salon. Les règles de départ de ton mode s’appliquent. Le décompte s’annule si ta latence retombe à 500 ms ou moins.
 
 ## Bêta et données
@@ -138,7 +138,7 @@ Si un ami utilise une autre version, invite-le à télécharger la même bêta a
 
 ## Classement du versus
 
-Pour trouver tes amis ou chercher un duel, utilisez tous la version 0.1.7. Les salons des versions précédentes restent séparés. Ton profil, ton expérience et ton historique restent disponibles. Les anciens points sont conservés à part et chaque joueur commence le nouveau classement à 1 000 points.
+Pour trouver tes amis ou chercher un duel, utilisez tous la version 0.1.8. Les salons des versions précédentes restent séparés. Ton profil, ton expérience et ton historique restent disponibles. Les points et la cote acquis en 0.1.7 sont conservés. Un nouveau joueur débute à 1 000 points.
 
 | Résultat validé | Top 100 permanent | Cote de saison du duel classé |
 | --- | ---: | ---: |
@@ -152,7 +152,9 @@ Le serveur vérifie les participants et compare les bilans. Le camp ayant le plu
 
 - **Validation en attente** indique que le serveur attend encore un ou plusieurs résultats. Laisse le jeu ouvert quelques secondes, puis actualise le Top 100.
 - **Résultats divergents** indique que les joueurs ont envoyé des bilans différents. La partie ne rapporte aucun point.
-- Un forfait peut décider de la victoire à l’écran. Pour qu’il compte au classement, tous les participants doivent confirmer le même départ. Une déconnexion sans confirmation peut donc laisser les points inchangés.
+- **Victoire ou défaite par forfait** applique le barème habituel. Le serveur doit avoir enregistré tous les participants au début du match. Quitter par le menu vaut abandon dès réception par le serveur, même pour l’hôte.
+- **Alt + F4, plantage ou panne Internet individuelle** peuvent entraîner la même défaite. Le serveur vérifie au moins 60 secondes d’absence à partir du dernier contact. La vérification peut donc se terminer un peu avant ou après une minute sur ton écran. **Garde le jeu ouvert jusqu’au verdict**, même si tu es déjà revenu au salon. La manche ne peut pas être rejointe.
+- Si les deux camps perdent le contact, si le service ne peut pas établir la continuité de la connexion des joueurs restants ou si le duel n’a pas été enregistré, il n’y a pas de victoire automatique.
 - Si ta cote est indisponible, utilise **Actualiser ma cote** avant de relancer la recherche.
 
-La validation enregistre les identifiants de jeu, le pseudo, les statistiques de versus et les confirmations de manche nécessaires au calcul du classement. Le Top 100 affiche les pseudos et les statistiques. Le partage facultatif des rapports de bêta reste indépendant du classement.
+La validation enregistre les identifiants de jeu, le pseudo, les statistiques de versus, les heures des derniers signaux de présence et les confirmations de manche nécessaires au calcul du classement. Le Top 100 affiche les pseudos et les statistiques. Le partage facultatif des rapports de bêta reste indépendant du classement.
