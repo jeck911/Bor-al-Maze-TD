@@ -4,6 +4,18 @@
 
 Les captures viennent du jeu pendant le développement de la bêta. Certaines montrent les décors en caméra libre, interface masquée. Clique sur une image pour l’ouvrir en taille réelle.
 
+## Sous le blindage
+
+Sur les trois premières lignes, suis la rupture du blindage et la décharge finale. La dernière ligne montre les retombées à gauche et un aperçu en profil Performance à droite.
+
+| Éclipse | Noyau Zéro |
+| --- | --- |
+| [![Les pièces du blindage d’Éclipse se détachent](images/eclipse-0111.jpg)](images/eclipse-0111.jpg) | [![Les phases de Noyau Zéro](images/noyau-0111.jpg)](images/noyau-0111.jpg) |
+
+### Minuit sur Vesta
+
+[![Les lumières des immeubles se reflètent dans la chaussée sous la pluie](images/vesta-0111.png)](images/vesta-0111.png)
+
 ## Une sélection, plusieurs groupes
 
 Le message au centre confirme que trois Corrosion viennent de recevoir **Solvant**. En bas, les flèches affichent le deuxième groupe sur cinq. Une seule des onze tours attend ce choix du palier III.

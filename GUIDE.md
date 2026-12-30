@@ -1,6 +1,6 @@
 # BORÉAL · Expédition
 
-## Installer la bêta 0.1.10 sur Windows 64 bits
+## Installer la bêta 0.1.11 sur Windows 64 bits
 
 [![Première installation de BORÉAL](images/installation.png)](images/installation.png)
 
@@ -8,24 +8,25 @@
 
 | Ta situation | Marche à suivre |
 | --- | --- |
-| Numéro du lanceur absent ou démarrage automatique | Ferme le jeu et le lanceur. Télécharge le **nouveau BOREAL.exe** ci-dessus et choisis **Mettre à jour le lanceur**. Une mise à jour du jeu seul conserve l’ancien lanceur. |
-| Lanceur 0.1.10.2 | Ouvre le raccourci BORÉAL et clique sur **Mettre à jour** si le bouton apparaît. Lorsqu’il devient **Jouer**, tu peux démarrer. |
+| Lanceur antérieur à 0.1.11.0 ou sans numéro | Ferme le jeu et le lanceur. Télécharge le **nouveau BOREAL.exe** ci-dessus et choisis **Mettre à jour le lanceur**. Une mise à jour du jeu seul conserve l’ancien lanceur. |
+| Lanceur 0.1.11.0 | Ouvre le raccourci BORÉAL et clique sur **Mettre à jour** si le bouton apparaît. Lorsqu’il devient **Jouer**, tu peux démarrer. |
 | Première installation | Ouvre **BOREAL.exe**, garde `C:\Program Files\BOREAL` ou choisis un dossier vide, puis clique sur **Installer**. Le raccourci Bureau est facultatif. Une fois le lanceur ouvert, choisis **Mettre à jour** pour récupérer la version actuelle, puis **Jouer**. |
 | Version Windows 0.1.2 | Lance [Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe) et ouvre le raccourci BORÉAL pour terminer cette première mise à jour. Ferme le jeu puis utilise le nouveau **BOREAL.exe** pour mettre le lanceur à niveau. |
 | Installation hors ligne | [Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe) contient le jeu de base 0.1.3. Exécute ensuite le nouveau **BOREAL.exe** pour remplacer l’ancien lanceur. |
 
-La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. Depuis les versions 0.1.7 à 0.1.9, le lanceur télécharge **487 280 octets** de fichiers de jeu pour passer à la **0.1.10** (488 ko affichés). Compte **94,1 Mo** depuis les versions 0.1.4 à 0.1.6 et **96,4 Mo** depuis la 0.1.3, hors manifeste.
+La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. Depuis les versions 0.1.7 à 0.1.10, il suffit de **493 471 octets** de fichiers de jeu pour passer à la **0.1.11** (494 ko affichés), hors mise à jour du lanceur. Compte **94,1 Mo** depuis les versions 0.1.4 à 0.1.6 et **96,5 Mo** depuis la 0.1.3, hors manifeste.
 
 Dans Program Files, Windows peut demander une autorisation pour le jeu et une autre pour le lanceur. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases).
 
 ## Lancer le jeu et le mettre à jour
 
-Depuis la 0.1.9, une seule fenêtre de jeu peut rester ouverte par session Windows. Un nouveau démarrage de cette version, même depuis un autre dossier, laisse la première partie intacte. Ferme les anciennes versions avant de lancer la 0.1.9.
+Depuis la 0.1.9, une seule fenêtre de jeu peut rester ouverte par session Windows. Un second démarrage, même depuis un autre dossier, laisse la première partie intacte. Ferme le jeu avant de le mettre à jour.
 
 **Quelle version utilises-tu ?** Au-dessus des notes, **Jeu installé** indique la version de BORÉAL à gauche. **Lanceur** indique la sienne à droite. Si tu signales un problème, précise les deux numéros.
 
-[![BORÉAL 0.1.10 à gauche et lanceur 0.1.10.2 à droite](images/accueil-lanceur.png)](images/accueil-lanceur.png)
+[![BORÉAL 0.1.11 à gauche et lanceur 0.1.11.0 à droite](images/accueil-lanceur.png)](images/accueil-lanceur.png)
 
+- **Mettre à jour le lanceur** apparaît en bas à gauche quand une nouvelle version du lanceur est disponible. Le lanceur vérifie le numéro à l’ouverture. Le téléchargement attend ton clic. Windows contrôle le fichier et l’assistant te demande de confirmer le remplacement. Tu peux aussi jouer et faire cette mise à jour plus tard si le jeu est à jour.
 - **Installer** apparaît au premier téléchargement. Choisis un dossier, puis lance l’installation.
 - **Mettre à jour** apparaît quand le lanceur détecte une nouvelle version. Il vérifie les fichiers téléchargés avant de les installer.
 - **Jouer** apparaît quand le jeu est prêt. Si la connexion est indisponible lors de la recherche, tu peux lancer ta version locale vérifiée ou réessayer.
@@ -37,6 +38,18 @@ La recherche des mises à jour est indépendante du partage des rapports de bêt
 ## Mesures de performance
 
 [Configurations PC visées pour la bêta](README.md#configuration-pc)
+
+### Bêta 0.1.11 en forte charge
+
+Sur Minuit sur Vesta, 376 tours et 524 à 532 unités participent au combat. Chaque mesure couvre 720 images après 90 images de chauffe. Le rendu de combat est calculé hors écran en 1 920 × 1 080 sous Direct3D 12, sans interface complète, sans son et sans V-Sync. Configuration utilisée pour les deux séries, Core i7-14700KF, GeForce RTX 4070 Ti SUPER et 32 Go de mémoire.
+
+| Profil | FPS moyens | Temps par image au 99ᵉ centile | FPS avec 4 processeurs logiques | 99ᵉ centile avec cette limite |
+| --- | ---: | ---: | ---: | ---: |
+| Performance | 108,0 | 11,97 ms | 98,5 | 11,28 ms |
+| Équilibré | 89,7 | 13,07 ms | 84,6 | 13,65 ms |
+| Élevé | 80,2 | 14,20 ms | 74,2 | 16,06 ms |
+
+La seconde série limite les ressources CPU du programme de test. Les deux séries utilisent la même carte graphique. Les performances sur un PC plus ancien restent à mesurer.
 
 ### Comparaison des bêtas 0.1.8 et 0.1.9
 
@@ -156,7 +169,7 @@ Si un ami utilise une autre version, invite-le à télécharger la même bêta a
 
 ## Classement du versus
 
-Les versions 0.1.8 à 0.1.10 utilisent les mêmes salons. Pour les tests à plusieurs, installez tous la 0.1.10. Les salons de la 0.1.7 et des versions antérieures restent séparés. Ton profil, ton expérience et ton historique restent disponibles. Les points et la cote acquis en 0.1.7 sont conservés. Un nouveau joueur débute à 1 000 points.
+Les versions 0.1.8 à 0.1.11 utilisent les mêmes salons. Pour les tests à plusieurs, installez tous la 0.1.11. Les salons de la 0.1.7 et des versions antérieures restent séparés. Ton profil, ton expérience et ton historique restent disponibles. Les points et la cote acquis en 0.1.7 sont conservés. Un nouveau joueur débute à 1 000 points.
 
 | Résultat validé | Top 100 permanent | Cote de saison du duel classé |
 | --- | ---: | ---: |
