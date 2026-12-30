@@ -1,6 +1,6 @@
 # BORÉAL · Expédition
 
-## Installer la bêta 0.1.11 sur Windows 64 bits
+## Installer la bêta 0.1.12 sur Windows 64 bits
 
 [![Première installation de BORÉAL](images/installation.png)](images/installation.png)
 
@@ -14,7 +14,7 @@
 | Version Windows 0.1.2 | Lance [Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe) et ouvre le raccourci BORÉAL pour terminer cette première mise à jour. Ferme le jeu puis utilise le nouveau **BOREAL.exe** pour mettre le lanceur à niveau. |
 | Installation hors ligne | [Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe) contient le jeu de base 0.1.3. Exécute ensuite le nouveau **BOREAL.exe** pour remplacer l’ancien lanceur. |
 
-La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. Depuis les versions 0.1.7 à 0.1.10, il suffit de **493 471 octets** de fichiers de jeu pour passer à la **0.1.11** (494 ko affichés), hors mise à jour du lanceur. Compte **94,1 Mo** depuis les versions 0.1.4 à 0.1.6 et **96,5 Mo** depuis la 0.1.3, hors manifeste.
+La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. Depuis les versions 0.1.7 à 0.1.11, il suffit de **495 085 octets** de fichiers de jeu pour passer à la **0.1.12** (496 ko affichés), hors mise à jour du lanceur. Compte **94,1 Mo** depuis les versions 0.1.4 à 0.1.6 et **96,5 Mo** depuis la 0.1.3, hors manifeste.
 
 Dans Program Files, Windows peut demander une autorisation pour le jeu et une autre pour le lanceur. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases).
 
@@ -24,7 +24,7 @@ Depuis la 0.1.9, une seule fenêtre de jeu peut rester ouverte par session Windo
 
 **Quelle version utilises-tu ?** Au-dessus des notes, **Jeu installé** indique la version de BORÉAL à gauche. **Lanceur** indique la sienne à droite. Si tu signales un problème, précise les deux numéros.
 
-[![BORÉAL 0.1.11 à gauche et lanceur 0.1.11.0 à droite](images/accueil-lanceur.png)](images/accueil-lanceur.png)
+[![BORÉAL 0.1.12 à gauche et lanceur 0.1.11.0 à droite](images/accueil-lanceur.png)](images/accueil-lanceur.png)
 
 - **Mettre à jour le lanceur** apparaît en bas à gauche quand une nouvelle version du lanceur est disponible. Le lanceur vérifie le numéro à l’ouverture. Le téléchargement attend ton clic. Windows contrôle le fichier et l’assistant te demande de confirmer le remplacement. Tu peux aussi jouer et faire cette mise à jour plus tard si le jeu est à jour.
 - **Installer** apparaît au premier téléchargement. Choisis un dossier, puis lance l’installation.
@@ -117,6 +117,18 @@ Le soleil et la météo évoluent au cours de la partie. L’intensité des pré
 
 La minicarte montre les obstacles, les tours et le trajet initial ou modifié des vagues. Le cadre blanc représente la zone que tu regardes. La touche **M** donne la vue d’ensemble. Les balises de zone Cadence, Cryo et Collecte ont été retirées.
 
+### Lire les niveaux des tours
+
+Le chiffre au-dessus du canon indique le niveau actuel. Il apparaît à la fin du chantier, y compris après une amélioration. Les barrières restent sans numéro. En vue soldat et en vol libre, les chiffres disparaissent.
+
+La peinture de la tour indique le camp. Les couleurs du chiffre indiquent le niveau. En multijoueur, le **1** est blanc argenté, le **2** vert menthe et le **3** rose pour les deux camps. En solo, une teinte de remplacement distingue le chiffre de ta livrée.
+
+[![Trois Vigies bleues et trois Vigies jaunes, du niveau 1 au niveau 3](images/niveaux-0112.png)](images/niveaux-0112.png)
+
+Si deux chiffres se superposent de loin, le jeu réduit leur taille ou en masque un. Rapproche la caméra pour les séparer. En construction, survole une de tes tours pour donner la priorité à son chiffre.
+
+### Construire et améliorer
+
 - Dans **Profil et arsenal → Arsenal**, choisis le drone et sa finition. Luciole est disponible dès le début, Manta au niveau 3 et Scarabée au niveau 6. Les trois châssis ont les mêmes performances.
 - En partie, l’encadré du drone permet d’améliorer son moteur entre les vagues. Les trois achats coûtent 4, 12 puis 32 pièces et augmentent chacun la vitesse de travail de 15 points de pourcentage. Le bonus expire à la fin de la partie. Vérifie l’or restant avant d’acheter le premier palier.
 - Pose une Vigie contre une Gémeaux. Sélectionne l’une d’elles pour voir la liaison et son bonus de cadence de 12 %. Les contacts en diagonale comptent. Chaque famille indique son partenaire.
@@ -169,7 +181,7 @@ Si un ami utilise une autre version, invite-le à télécharger la même bêta a
 
 ## Classement du versus
 
-Les versions 0.1.8 à 0.1.11 utilisent les mêmes salons. Pour les tests à plusieurs, installez tous la 0.1.11. Les salons de la 0.1.7 et des versions antérieures restent séparés. Ton profil, ton expérience et ton historique restent disponibles. Les points et la cote acquis en 0.1.7 sont conservés. Un nouveau joueur débute à 1 000 points.
+Les versions 0.1.8 à 0.1.12 utilisent les mêmes salons. Pour les tests à plusieurs, installez tous la 0.1.12. Les salons de la 0.1.7 et des versions antérieures restent séparés. Ton profil, ton expérience et ton historique restent disponibles. Les points et la cote acquis en 0.1.7 sont conservés. Un nouveau joueur débute à 1 000 points.
 
 | Résultat validé | Top 100 permanent | Cote de saison du duel classé |
 | --- | ---: | ---: |

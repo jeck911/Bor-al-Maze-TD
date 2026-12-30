@@ -41,15 +41,21 @@
 
 **Pour jouer entre amis**, ouvre **Salon multijoueur**, choisis le nombre de joueurs, crée une partie et envoie le code en privé. Les autres choisissent **Rejoindre avec un code**. La carte se charge quand le groupe est complet. Chaque joueur confirme sa préparation avant la première vague.
 
+### Dans la bêta 0.1.12
+
+**Repère les tours à améliorer.** En vue de construction, le chiffre au-dessus de chaque tour indique son niveau. En multijoueur, les camps bleu et jaune utilisent les mêmes repères. Le **1** est blanc argenté, le **2** vert menthe et le **3** rose. En solo, la palette s’adapte à la peinture choisie.
+
+[![Les trois niveaux de la Vigie dans les deux camps](images/niveaux-0112.png)](images/niveaux-0112.png)
+
+Avec le lanceur **0.1.11.0**, clique sur **Mettre à jour**, puis sur **Jouer**. Le numéro du jeu passe à **0.1.12**. Le lanceur conserve son propre numéro.
+
+[![Le lanceur propose la version 0.1.12 du jeu](images/mise-a-jour.png)](images/mise-a-jour.png)
+
 ### Dans la bêta 0.1.11
 
 **Surveille le cœur des boss.** Le blindage d’Éclipse et de Noyau Zéro cède par étapes. Les volets s’ouvrent et les pièces arrachées retombent autour de la carcasse. [Voir les séquences dans la galerie](GALERIE.md#sous-le-blindage).
 
 **À hauteur de tour**, les gouttes rebondissent sur les dalles et les rafales soulèvent la neige ou la poussière. Les ambiances suivent le mouvement de la caméra. Dans le dossier du pilote, passe d’une partie à l’autre avec les flèches, même si son replay n’est plus disponible.
-
-**Tu as déjà BORÉAL ?** Ferme le jeu et ton ancien lanceur. Télécharge le [nouveau BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/latest/download/BOREAL.exe), puis choisis **Mettre à jour le lanceur**. À partir de la version **0.1.11.0**, le lanceur te préviendra lui-même des prochaines versions. Ton dossier et tes sauvegardes restent en place.
-
-[![Le lanceur propose la version 0.1.11 du jeu](images/mise-a-jour.png)](images/mise-a-jour.png)
 
 ### Dans la bêta 0.1.9
 
@@ -129,13 +135,13 @@ Pour comparer ton PC, appuie sur **F3** en partie. Dans **Réglages → Graphism
 | Version Windows 0.1.2 | Lance [Activer-Lanceur-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Activer-Lanceur-BOREAL.exe) et ouvre le raccourci BORÉAL pour terminer cette première mise à jour. Ferme le jeu puis utilise le nouveau **BOREAL.exe** pour mettre le lanceur à niveau. |
 | Installation hors ligne | [Installer-BOREAL.exe](https://github.com/jeck911/Bor-al-Maze-TD/releases/download/v0.1.3/Installer-BOREAL.exe) contient le jeu de base 0.1.3. Exécute ensuite le nouveau **BOREAL.exe** pour remplacer l’ancien lanceur. |
 
-La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. Depuis les versions 0.1.7 à 0.1.10, il suffit de **493 471 octets** de fichiers de jeu pour passer à la **0.1.11** (494 ko affichés), hors mise à jour du lanceur. Compte **94,1 Mo** depuis les versions 0.1.4 à 0.1.6 et **96,5 Mo** depuis la 0.1.3, hors manifeste.
+La première installation télécharge environ **1,84 Go** pour la base 0.1.3. Prévois **5,2 Go libres** si le jeu et les fichiers temporaires partagent le même disque. Depuis les versions 0.1.7 à 0.1.11, il suffit de **495 085 octets** de fichiers de jeu pour passer à la **0.1.12** (496 ko affichés), hors mise à jour du lanceur. Compte **94,1 Mo** depuis les versions 0.1.4 à 0.1.6 et **96,5 Mo** depuis la 0.1.3, hors manifeste.
 
 Dans Program Files, Windows peut demander une autorisation pour le jeu et une autre pour le lanceur. Si ton compte ne le permet pas, choisis un dossier personnel vide. Les exécutables de cette bêta ne portent pas de signature d’éditeur Windows. Télécharge-les depuis les [versions officielles de BORÉAL](https://github.com/jeck911/Bor-al-Maze-TD/releases).
 
 **Quelle version utilises-tu ?** Au-dessus des notes, **Jeu installé** indique la version de BORÉAL à gauche. **Lanceur** indique la sienne à droite. Si tu signales un problème, précise les deux numéros.
 
-[![BORÉAL 0.1.11 à gauche et lanceur 0.1.11.0 à droite](images/accueil-lanceur.png)](images/accueil-lanceur.png)
+[![BORÉAL 0.1.12 à gauche et lanceur 0.1.11.0 à droite](images/accueil-lanceur.png)](images/accueil-lanceur.png)
 
 - **Mettre à jour le lanceur** apparaît en bas à gauche quand une nouvelle version du lanceur est disponible. Le lanceur vérifie le numéro à l’ouverture. Le téléchargement attend ton clic. Windows contrôle le fichier et l’assistant te demande de confirmer le remplacement. Tu peux aussi jouer et faire cette mise à jour plus tard si le jeu est à jour.
 - **Installer** apparaît au premier téléchargement. Choisis un dossier, puis lance l’installation.
